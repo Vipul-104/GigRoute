@@ -1,0 +1,501 @@
+partner_id,partner_name,home_area,preferred_working_area,latitude,longitude,vehicle_type,preferred_shift,minimum_expected_earnings,maximum_travel_distance_km,fuel_cost_per_km,experience_months,available_now,location_consent,registration_date,is_simulated
+P0001,Partner 0001,Kothrud,Kothrud,18.502063,73.801277,Scooter,Afternoon,507,10,2.260000,58,True,True,2025-11-25,True
+P0002,Partner 0002,Kothrud,Deccan,18.507198,73.808660,Motorcycle,Evening,476,8,2.460000,9,True,True,2025-05-26,True
+P0003,Partner 0003,Kothrud,Kothrud,18.507167,73.806210,Scooter,Afternoon,562,12,1.860000,48,False,True,2024-09-21,True
+P0004,Partner 0004,Kothrud,Kothrud,18.503061,73.812972,Motorcycle,Afternoon,542,8,1.920000,24,True,True,2024-08-08,True
+P0005,Partner 0005,Kothrud,Hadapsar,18.506715,73.812704,Motorcycle,Evening,300,20,2.700000,9,False,True,2025-08-07,True
+P0006,Partner 0006,Kothrud,Karve Nagar,,,Scooter,Morning,601,5,2.130000,22,True,False,2025-04-06,True
+P0007,Partner 0007,Kothrud,Kothrud,18.509695,73.810682,Motorcycle,Morning,473,8,2.390000,47,False,True,2024-12-07,True
+P0008,Partner 0008,Kothrud,Kothrud,18.497484,73.808760,Electric scooter,Afternoon,727,8,0.280000,20,False,True,2025-07-16,True
+P0009,Partner 0009,Kothrud,Kothrud,18.502183,73.809808,Motorcycle,Evening,609,8,2.630000,68,False,True,2026-06-24,True
+P0010,Partner 0010,Kothrud,Kothrud,18.506391,73.800334,Scooter,Morning,384,3,1.810000,44,False,True,2024-09-10,True
+P0011,Partner 0011,Kothrud,Karve Nagar,,,Motorcycle,Evening,548,8,2.750000,46,False,False,2025-12-04,True
+P0012,Partner 0012,Kothrud,Kothrud,18.515416,73.800797,Scooter,Evening,458,5,2.590000,18,True,True,2026-01-22,True
+P0013,Partner 0013,Kothrud,Kothrud,18.507372,73.806143,Motorcycle,Morning,793,12,2.740000,69,True,True,2026-01-09,True
+P0014,Partner 0014,Kothrud,Kothrud,,,Motorcycle,Evening,563,5,2.110000,60,False,False,2024-07-13,True
+P0015,Partner 0015,Kothrud,Kothrud,18.506626,73.805941,Motorcycle,Afternoon,500,5,2.310000,67,False,True,2025-02-17,True
+P0016,Partner 0016,Kothrud,Deccan,18.508910,73.806825,Motorcycle,Morning,514,12,2.100000,9,True,True,2025-07-15,True
+P0017,Partner 0017,Kothrud,Kothrud,18.512712,73.811969,Motorcycle,Evening,815,20,2.220000,69,False,True,2026-06-27,True
+P0018,Partner 0018,Kothrud,Kothrud,,,Motorcycle,Afternoon,428,12,1.910000,21,False,False,2024-11-11,True
+P0019,Partner 0019,Kothrud,Karve Nagar,18.504198,73.810991,Scooter,Afternoon,429,10,2.350000,70,True,True,2024-10-15,True
+P0020,Partner 0020,Kothrud,Deccan,18.506477,73.806948,Motorcycle,Evening,474,12,2.620000,23,True,True,2025-11-20,True
+P0021,Partner 0021,Kothrud,Kothrud,18.508022,73.807837,Motorcycle,Afternoon,723,5,1.850000,67,True,True,2025-08-26,True
+P0022,Partner 0022,Kothrud,Kothrud,,,Electric scooter,Morning,759,8,0.270000,35,False,False,2026-02-21,True
+P0023,Partner 0023,Kothrud,Kothrud,18.511941,73.811135,Electric scooter,Evening,300,8,0.270000,18,False,True,2025-09-14,True
+P0024,Partner 0024,Kothrud,Baner,,,Scooter,Morning,517,15,2.480000,58,False,False,2025-01-15,True
+P0025,Partner 0025,Kothrud,Kothrud,18.506697,73.814698,Motorcycle,Afternoon,641,15,2.280000,12,True,True,2025-09-04,True
+P0026,Partner 0026,Kothrud,Kothrud,18.510628,73.806474,Bicycle,Afternoon,570,8,0.000000,26,False,True,2024-10-24,True
+P0027,Partner 0027,Kothrud,Kothrud,,,Scooter,Morning,492,15,2.330000,5,False,False,2025-12-06,True
+P0028,Partner 0028,Kothrud,Kothrud,18.507188,73.806153,Motorcycle,Morning,356,15,2.740000,14,False,True,2025-01-27,True
+P0029,Partner 0029,Kothrud,Shivajinagar,,,Motorcycle,Morning,628,10,2.390000,58,False,False,2026-05-26,True
+P0030,Partner 0030,Kothrud,Kothrud,18.509849,73.799569,Scooter,Evening,467,10,2.300000,10,True,True,2024-08-30,True
+P0031,Partner 0031,Kothrud,Kothrud,,,Scooter,Evening,425,10,2.030000,8,True,False,2025-01-16,True
+P0032,Partner 0032,Kothrud,Kothrud,18.509168,73.806814,Scooter,Evening,330,8,2.080000,9,False,True,2025-01-22,True
+P0033,Partner 0033,Kothrud,Kothrud,,,Scooter,Morning,803,8,2.650000,68,False,False,2025-08-30,True
+P0034,Partner 0034,Kothrud,Kothrud,18.506849,73.807770,Electric scooter,Morning,496,5,0.350000,70,False,True,2025-08-05,True
+P0035,Partner 0035,Kothrud,Kothrud,,,Electric scooter,Evening,511,12,0.350000,22,False,False,2024-12-18,True
+P0036,Partner 0036,Kothrud,Kothrud,18.516611,73.809379,Motorcycle,Morning,690,10,1.940000,62,False,True,2024-12-19,True
+P0037,Partner 0037,Kothrud,Kothrud,18.509458,73.801166,Motorcycle,Morning,694,3,2.650000,66,False,True,2026-01-06,True
+P0038,Partner 0038,Kothrud,Kothrud,,,Motorcycle,Afternoon,447,12,2.000000,8,False,False,2026-04-03,True
+P0039,Partner 0039,Kothrud,Kothrud,,,Motorcycle,Evening,758,15,2.070000,54,False,False,2026-04-21,True
+P0040,Partner 0040,Kothrud,Kothrud,18.505079,73.798227,Motorcycle,Afternoon,484,3,1.890000,56,False,True,2026-02-19,True
+P0041,Partner 0041,Kothrud,Kothrud,18.504276,73.817395,Scooter,Afternoon,583,10,2.400000,33,True,True,2025-12-28,True
+P0042,Partner 0042,Kothrud,Kothrud,18.508489,73.808880,Motorcycle,Afternoon,591,10,2.100000,44,True,True,2025-08-27,True
+P0043,Partner 0043,Kothrud,Kothrud,18.510910,73.808448,Scooter,Morning,412,8,2.170000,46,False,True,2026-03-17,True
+P0044,Partner 0044,Kothrud,Kothrud,18.508238,73.803936,Scooter,Evening,746,12,2.130000,38,False,True,2025-04-07,True
+P0045,Partner 0045,Kothrud,Hinjewadi,18.509133,73.801994,Motorcycle,Morning,574,15,2.640000,28,False,True,2025-07-11,True
+P0046,Partner 0046,Kothrud,Kothrud,18.506552,73.809695,Scooter,Evening,300,3,1.710000,5,True,True,2025-08-21,True
+P0047,Partner 0047,Kothrud,Kothrud,18.511340,73.806496,Bicycle,Evening,413,5,0.000000,32,False,True,2024-12-23,True
+P0048,Partner 0048,Kothrud,Kothrud,18.504902,73.807184,Motorcycle,Evening,737,8,1.970000,50,False,True,2025-09-04,True
+P0049,Partner 0049,Kothrud,Viman Nagar,18.511214,73.809799,Scooter,Afternoon,371,15,2.130000,10,True,True,2025-07-21,True
+P0050,Partner 0050,Kothrud,Kothrud,18.504052,73.807816,Scooter,Evening,300,15,2.190000,1,False,True,2026-05-02,True
+P0051,Partner 0051,Karve Nagar,Karve Nagar,,,Motorcycle,Afternoon,672,10,2.170000,61,False,False,2025-01-12,True
+P0052,Partner 0052,Karve Nagar,Shivajinagar,18.481696,73.815123,Electric scooter,Afternoon,502,8,0.370000,62,True,True,2025-05-08,True
+P0053,Partner 0053,Karve Nagar,Shivajinagar,18.491170,73.824036,Motorcycle,Afternoon,582,8,2.730000,46,False,True,2025-02-19,True
+P0054,Partner 0054,Karve Nagar,Karve Nagar,18.496506,73.819493,Scooter,Afternoon,615,3,2.180000,71,False,True,2024-12-30,True
+P0055,Partner 0055,Karve Nagar,Hadapsar,18.482611,73.823278,Scooter,Morning,341,12,2.350000,30,False,True,2024-08-02,True
+P0056,Partner 0056,Karve Nagar,Karve Nagar,18.489947,73.819413,Scooter,Afternoon,300,12,2.690000,21,True,True,2024-10-20,True
+P0057,Partner 0057,Karve Nagar,Karve Nagar,18.497297,73.816277,Electric scooter,Afternoon,445,12,0.260000,4,False,True,2025-10-06,True
+P0058,Partner 0058,Karve Nagar,Kothrud,,,Scooter,Morning,394,12,2.500000,27,False,False,2026-05-27,True
+P0059,Partner 0059,Karve Nagar,Karve Nagar,18.489193,73.820754,Electric scooter,Morning,300,3,0.490000,45,True,True,2025-12-30,True
+P0060,Partner 0060,Karve Nagar,Karve Nagar,18.489117,73.824852,Electric scooter,Afternoon,569,15,0.320000,49,False,True,2026-05-01,True
+P0061,Partner 0061,Karve Nagar,Karve Nagar,18.488185,73.819439,Bicycle,Evening,352,20,0.000000,52,True,True,2024-10-23,True
+P0062,Partner 0062,Karve Nagar,Karve Nagar,18.493525,73.822053,Motorcycle,Evening,514,15,1.820000,22,True,True,2025-08-09,True
+P0063,Partner 0063,Karve Nagar,Wakad,18.492416,73.818228,Motorcycle,Evening,564,20,2.130000,65,False,True,2024-09-15,True
+P0064,Partner 0064,Karve Nagar,Karve Nagar,18.491847,73.823476,Electric scooter,Afternoon,569,10,0.350000,54,False,True,2026-05-19,True
+P0065,Partner 0065,Karve Nagar,Karve Nagar,,,Scooter,Afternoon,473,8,2.510000,49,False,False,2024-09-20,True
+P0066,Partner 0066,Karve Nagar,Karve Nagar,,,Scooter,Morning,300,3,2.130000,13,True,False,2026-03-23,True
+P0067,Partner 0067,Karve Nagar,Karve Nagar,18.484851,73.819774,Motorcycle,Evening,602,3,1.850000,62,False,True,2026-04-12,True
+P0068,Partner 0068,Karve Nagar,Karve Nagar,18.494392,73.820350,Motorcycle,Morning,425,5,2.660000,4,True,True,2026-03-06,True
+P0069,Partner 0069,Karve Nagar,Karve Nagar,,,Electric scooter,Evening,300,8,0.340000,16,False,False,2025-11-11,True
+P0070,Partner 0070,Kothrud,Karve Nagar,,,Motorcycle,Evening,538,5,2.260000,35,True,False,2024-10-17,True
+P0071,Partner 0071,Karve Nagar,Kothrud,18.490386,73.820812,Scooter,Afternoon,300,5,1.940000,0,False,True,2026-04-29,True
+P0072,Partner 0072,Karve Nagar,Kothrud,18.494805,73.813581,Motorcycle,Afternoon,765,3,2.720000,45,False,True,2025-05-27,True
+P0073,Partner 0073,Karve Nagar,Kothrud,,,Scooter,Afternoon,518,8,1.920000,23,True,False,2025-06-25,True
+P0074,Partner 0074,Karve Nagar,Karve Nagar,18.489474,73.818130,Scooter,Morning,573,3,2.440000,60,True,True,2025-11-15,True
+P0075,Partner 0075,Karve Nagar,Karve Nagar,18.495286,73.820003,Motorcycle,Evening,644,5,1.820000,43,True,True,2025-05-29,True
+P0076,Partner 0076,Karve Nagar,Wakad,18.492808,73.821336,Scooter,Afternoon,310,15,1.990000,39,True,True,2025-10-27,True
+P0077,Partner 0077,Karve Nagar,Karve Nagar,,,Motorcycle,Evening,505,10,2.410000,13,False,False,2025-05-29,True
+P0078,Partner 0078,Kothrud,Karve Nagar,,,Scooter,Afternoon,512,10,2.210000,68,True,False,2026-06-23,True
+P0079,Partner 0079,Karve Nagar,Deccan,18.494076,73.826417,Bicycle,Evening,576,3,0.000000,19,False,True,2026-02-23,True
+P0080,Partner 0080,Karve Nagar,Karve Nagar,,,Electric scooter,Afternoon,675,5,0.380000,62,False,False,2025-09-07,True
+P0081,Partner 0081,Karve Nagar,Karve Nagar,18.496065,73.812905,Electric scooter,Afternoon,563,12,0.280000,0,False,True,2026-02-04,True
+P0082,Partner 0082,Karve Nagar,Kothrud,,,Motorcycle,Afternoon,590,8,2.120000,25,False,False,2025-04-19,True
+P0083,Partner 0083,Karve Nagar,Karve Nagar,18.486496,73.823018,Motorcycle,Evening,322,20,1.960000,29,False,True,2025-11-22,True
+P0084,Partner 0084,Karve Nagar,Karve Nagar,,,Electric scooter,Afternoon,340,5,0.350000,34,True,False,2026-02-06,True
+P0085,Partner 0085,Kothrud,Karve Nagar,18.506687,73.812915,Scooter,Morning,464,5,1.810000,38,False,True,2026-01-14,True
+P0086,Partner 0086,Karve Nagar,Kothrud,,,Bicycle,Morning,607,15,0.000000,71,True,False,2025-05-04,True
+P0087,Partner 0087,Karve Nagar,Karve Nagar,,,Scooter,Afternoon,490,10,2.240000,38,False,False,2026-03-04,True
+P0088,Partner 0088,Karve Nagar,Kothrud,18.486377,73.822743,Scooter,Afternoon,326,10,2.470000,3,False,True,2026-02-03,True
+P0089,Partner 0089,Karve Nagar,Karve Nagar,,,Motorcycle,Afternoon,395,3,2.210000,8,False,False,2026-05-18,True
+P0090,Partner 0090,Karve Nagar,Hadapsar,18.489895,73.823359,Motorcycle,Evening,445,15,2.740000,24,False,True,2026-05-09,True
+P0091,Partner 0091,Karve Nagar,Karve Nagar,18.493027,73.823982,Motorcycle,Morning,616,8,2.750000,6,False,True,2025-07-19,True
+P0092,Partner 0092,Karve Nagar,Karve Nagar,18.491216,73.819445,Motorcycle,Afternoon,494,5,2.410000,11,False,True,2026-05-11,True
+P0093,Partner 0093,Karve Nagar,Kothrud,,,Scooter,Evening,428,5,1.850000,59,True,False,2024-11-12,True
+P0094,Partner 0094,Kothrud,Karve Nagar,,,Electric scooter,Evening,405,8,0.320000,45,False,False,2026-01-31,True
+P0095,Partner 0095,Karve Nagar,Kothrud,18.493249,73.824103,Motorcycle,Afternoon,552,3,2.430000,20,True,True,2025-07-09,True
+P0096,Partner 0096,Karve Nagar,Karve Nagar,18.483482,73.821443,Bicycle,Morning,509,12,0.000000,38,False,True,2025-10-28,True
+P0097,Partner 0097,Karve Nagar,Karve Nagar,,,Scooter,Afternoon,468,3,2.690000,49,True,False,2025-08-09,True
+P0098,Partner 0098,Karve Nagar,Karve Nagar,,,Scooter,Evening,420,20,2.260000,10,True,False,2025-01-29,True
+P0099,Partner 0099,Karve Nagar,Karve Nagar,18.493194,73.823894,Motorcycle,Afternoon,695,10,2.470000,66,True,True,2026-03-29,True
+P0100,Partner 0100,Karve Nagar,Karve Nagar,,,Electric scooter,Evening,570,8,0.340000,66,True,False,2025-03-08,True
+P0101,Partner 0101,Deccan,Deccan,,,Motorcycle,Evening,454,5,2.340000,20,False,False,2025-06-03,True
+P0102,Partner 0102,Deccan,Deccan,18.506599,73.842173,Scooter,Evening,489,5,1.720000,39,True,True,2025-09-16,True
+P0103,Partner 0103,Deccan,Viman Nagar,18.508949,73.836293,Scooter,Evening,491,20,2.030000,59,False,True,2026-01-07,True
+P0104,Partner 0104,Deccan,Kharadi,,,Scooter,Afternoon,653,20,2.180000,45,True,False,2025-08-07,True
+P0105,Partner 0105,Deccan,Deccan,18.515859,73.833380,Electric scooter,Morning,404,5,0.310000,47,False,True,2025-10-11,True
+P0106,Partner 0106,Deccan,Deccan,,,Motorcycle,Evening,433,15,2.190000,32,True,False,2024-07-13,True
+P0107,Partner 0107,Deccan,Kothrud,,,Motorcycle,Afternoon,558,10,1.940000,42,False,False,2024-12-09,True
+P0108,Partner 0108,Deccan,Shivajinagar,18.510388,73.834327,Scooter,Morning,476,3,2.390000,58,False,True,2025-03-19,True
+P0109,Partner 0109,Deccan,Shivajinagar,,,Motorcycle,Afternoon,528,3,2.260000,12,True,False,2025-08-30,True
+P0110,Partner 0110,Deccan,Hadapsar,,,Scooter,Morning,400,12,2.020000,17,False,False,2025-01-08,True
+P0111,Partner 0111,Deccan,Karve Nagar,18.512867,73.835463,Motorcycle,Evening,404,5,1.850000,16,True,True,2026-07-01,True
+P0112,Partner 0112,Shivajinagar,Deccan,18.523909,73.843480,Electric scooter,Afternoon,610,10,0.440000,33,False,True,2024-11-19,True
+P0113,Partner 0113,Shivajinagar,Deccan,18.527997,73.845666,Motorcycle,Evening,562,5,2.020000,45,True,True,2026-02-01,True
+P0114,Partner 0114,Deccan,Deccan,,,Motorcycle,Morning,401,5,2.790000,8,True,False,2024-10-25,True
+P0115,Partner 0115,Deccan,Shivajinagar,,,Motorcycle,Afternoon,608,8,2.020000,71,False,False,2025-07-26,True
+P0116,Partner 0116,Deccan,Deccan,,,Scooter,Afternoon,371,10,1.730000,38,True,False,2026-05-27,True
+P0117,Partner 0117,Deccan,Karve Nagar,,,Scooter,Morning,575,8,2.090000,55,False,False,2025-12-19,True
+P0118,Partner 0118,Deccan,Deccan,18.516819,73.834248,Scooter,Evening,594,10,1.870000,22,True,True,2024-11-04,True
+P0119,Partner 0119,Deccan,Deccan,18.516907,73.842094,Scooter,Morning,429,20,1.910000,65,True,True,2026-04-21,True
+P0120,Partner 0120,Shivajinagar,Deccan,18.528670,73.849624,Motorcycle,Evening,573,5,2.060000,67,False,True,2025-04-18,True
+P0121,Partner 0121,Deccan,Deccan,18.519561,73.840705,Electric scooter,Evening,600,3,0.510000,64,False,True,2026-04-18,True
+P0122,Partner 0122,Deccan,Deccan,18.506050,73.831091,Electric scooter,Afternoon,423,3,0.310000,58,False,True,2024-07-27,True
+P0123,Partner 0123,Deccan,Deccan,18.514055,73.837530,Motorcycle,Evening,435,8,1.900000,36,True,True,2024-12-04,True
+P0124,Partner 0124,Deccan,Deccan,18.523613,73.831748,Motorcycle,Afternoon,639,8,2.130000,19,False,True,2025-08-11,True
+P0125,Partner 0125,Deccan,Deccan,18.518291,73.838375,Motorcycle,Afternoon,606,10,2.520000,33,False,True,2024-08-03,True
+P0126,Partner 0126,Deccan,Deccan,,,Bicycle,Evening,475,12,0.000000,13,False,False,2025-04-27,True
+P0127,Partner 0127,Deccan,Kothrud,18.515283,73.836025,Scooter,Morning,516,8,2.260000,6,True,True,2026-06-12,True
+P0128,Partner 0128,Shivajinagar,Deccan,,,Motorcycle,Afternoon,691,8,2.680000,62,True,False,2024-07-20,True
+P0129,Partner 0129,Deccan,Kothrud,18.524584,73.833511,Electric scooter,Afternoon,486,5,0.320000,36,True,True,2024-08-30,True
+P0130,Partner 0130,Deccan,Karve Nagar,18.506818,73.829222,Scooter,Afternoon,359,3,2.070000,35,False,True,2026-03-31,True
+P0131,Partner 0131,Deccan,Deccan,18.523837,73.837338,Scooter,Afternoon,390,15,2.160000,31,True,True,2025-02-20,True
+P0132,Partner 0132,Deccan,Deccan,18.516054,73.841666,Motorcycle,Afternoon,461,10,1.990000,48,False,True,2025-07-12,True
+P0133,Partner 0133,Deccan,Karve Nagar,18.519587,73.830650,Scooter,Afternoon,622,8,2.130000,71,False,True,2026-03-27,True
+P0134,Partner 0134,Shivajinagar,Deccan,18.535567,73.847150,Motorcycle,Evening,475,20,2.740000,2,False,True,2024-12-30,True
+P0135,Partner 0135,Deccan,Deccan,,,Scooter,Morning,631,5,2.100000,57,True,False,2025-08-15,True
+P0136,Partner 0136,Deccan,Deccan,,,Motorcycle,Evening,479,5,2.670000,70,False,False,2026-04-01,True
+P0137,Partner 0137,Shivajinagar,Deccan,,,Scooter,Evening,552,15,2.240000,9,False,False,2024-08-05,True
+P0138,Partner 0138,Deccan,Deccan,18.511659,73.838572,Motorcycle,Morning,458,8,1.880000,41,False,True,2024-12-17,True
+P0139,Partner 0139,Deccan,Deccan,18.516782,73.846333,Scooter,Evening,685,3,2.640000,67,True,True,2024-10-12,True
+P0140,Partner 0140,Deccan,Deccan,18.520002,73.832556,Scooter,Evening,500,5,2.330000,58,False,True,2026-02-06,True
+P0141,Partner 0141,Deccan,Deccan,18.512306,73.836976,Bicycle,Afternoon,484,20,0.000000,45,False,True,2024-10-28,True
+P0142,Partner 0142,Deccan,Deccan,18.508253,73.838882,Motorcycle,Evening,589,5,2.520000,65,True,True,2026-03-02,True
+P0143,Partner 0143,Deccan,Deccan,18.519589,73.835736,Scooter,Afternoon,452,8,2.180000,13,False,True,2024-09-06,True
+P0144,Partner 0144,Deccan,Deccan,18.504788,73.837970,Electric scooter,Evening,576,5,0.420000,52,False,True,2026-05-19,True
+P0145,Partner 0145,Deccan,Deccan,,,Scooter,Afternoon,607,8,2.050000,47,False,False,2025-08-22,True
+P0146,Partner 0146,Deccan,Deccan,,,Scooter,Afternoon,335,8,2.440000,35,True,False,2025-08-05,True
+P0147,Partner 0147,Deccan,Deccan,,,Electric scooter,Morning,385,5,0.350000,54,True,False,2025-05-22,True
+P0148,Partner 0148,Deccan,Deccan,18.515411,73.826251,Scooter,Evening,393,5,1.880000,54,True,True,2025-10-17,True
+P0149,Partner 0149,Shivajinagar,Deccan,18.526883,73.850909,Scooter,Evening,479,8,2.480000,10,True,True,2025-05-09,True
+P0150,Partner 0150,Deccan,Deccan,18.512641,73.836369,Motorcycle,Morning,819,15,2.040000,66,True,True,2025-01-06,True
+P0151,Partner 0151,Baner,Baner,18.559931,73.776977,Bicycle,Afternoon,401,8,0.000000,19,False,True,2025-10-12,True
+P0152,Partner 0152,Baner,Baner,,,Bicycle,Evening,588,20,0.000000,36,True,False,2024-12-09,True
+P0153,Partner 0153,Baner,Baner,18.553926,73.777842,Electric scooter,Morning,468,8,0.290000,5,False,True,2025-02-03,True
+P0154,Partner 0154,Baner,Karve Nagar,18.559196,73.784529,Scooter,Afternoon,478,20,2.640000,64,True,True,2025-08-25,True
+P0155,Partner 0155,Baner,Baner,18.551598,73.785840,Electric scooter,Morning,591,5,0.490000,48,True,True,2026-02-13,True
+P0156,Partner 0156,Baner,Baner,18.560490,73.788822,Motorcycle,Morning,673,15,2.760000,59,True,True,2025-05-23,True
+P0157,Partner 0157,Baner,Wakad,,,Motorcycle,Afternoon,608,5,2.640000,61,False,False,2026-01-29,True
+P0158,Partner 0158,Baner,Baner,18.566905,73.784631,Motorcycle,Afternoon,644,3,2.550000,41,True,True,2026-03-11,True
+P0159,Partner 0159,Baner,Baner,,,Scooter,Afternoon,450,8,2.390000,9,False,False,2024-07-24,True
+P0160,Partner 0160,Baner,Wakad,,,Motorcycle,Morning,484,5,2.270000,29,True,False,2026-03-29,True
+P0161,Partner 0161,Baner,Wakad,,,Electric scooter,Morning,496,5,0.340000,43,False,False,2025-12-16,True
+P0162,Partner 0162,Wakad,Baner,,,Motorcycle,Morning,464,8,1.840000,9,False,False,2026-05-01,True
+P0163,Partner 0163,Baner,Wakad,,,Electric scooter,Afternoon,594,5,0.330000,38,False,False,2026-05-26,True
+P0164,Partner 0164,Baner,Baner,,,Bicycle,Evening,538,12,0.000000,22,False,False,2026-04-16,True
+P0165,Partner 0165,Baner,Kothrud,,,Motorcycle,Morning,605,10,1.920000,59,False,False,2024-07-21,True
+P0166,Partner 0166,Baner,Baner,,,Bicycle,Morning,596,10,0.000000,58,False,False,2026-01-05,True
+P0167,Partner 0167,Baner,Wakad,,,Scooter,Evening,407,5,2.620000,49,False,False,2026-03-11,True
+P0168,Partner 0168,Baner,Karve Nagar,18.557756,73.789278,Electric scooter,Evening,410,8,0.380000,6,True,True,2025-04-18,True
+P0169,Partner 0169,Baner,Baner,18.563054,73.773463,Motorcycle,Afternoon,568,12,2.020000,67,True,True,2025-02-04,True
+P0170,Partner 0170,Baner,Deccan,18.563833,73.778344,Motorcycle,Morning,406,8,2.550000,39,False,True,2025-12-28,True
+P0171,Partner 0171,Baner,Baner,,,Motorcycle,Morning,473,5,2.030000,54,False,False,2025-09-11,True
+P0172,Partner 0172,Baner,Shivajinagar,18.556575,73.775917,Motorcycle,Evening,313,10,2.690000,38,False,True,2024-11-06,True
+P0173,Partner 0173,Baner,Wakad,,,Bicycle,Morning,608,5,0.000000,60,True,False,2025-11-04,True
+P0174,Partner 0174,Baner,Baner,,,Motorcycle,Evening,424,5,1.930000,15,False,False,2025-06-16,True
+P0175,Partner 0175,Wakad,Baner,18.599343,73.763288,Motorcycle,Morning,481,10,2.270000,46,True,True,2026-05-13,True
+P0176,Partner 0176,Baner,Baner,,,Motorcycle,Evening,508,5,2.490000,47,True,False,2024-10-23,True
+P0177,Partner 0177,Baner,Baner,,,Motorcycle,Morning,651,5,2.370000,55,False,False,2026-01-03,True
+P0178,Partner 0178,Wakad,Baner,18.598580,73.762925,Scooter,Afternoon,516,10,1.770000,54,True,True,2025-08-14,True
+P0179,Partner 0179,Baner,Kothrud,18.551360,73.777312,Scooter,Evening,601,8,2.170000,39,True,True,2025-07-07,True
+P0180,Partner 0180,Baner,Baner,,,Motorcycle,Afternoon,524,10,2.320000,67,True,False,2025-03-07,True
+P0181,Partner 0181,Baner,Wakad,18.561855,73.781439,Motorcycle,Evening,339,8,2.230000,32,True,True,2025-10-11,True
+P0182,Partner 0182,Baner,Baner,,,Motorcycle,Morning,443,10,2.430000,14,False,False,2025-11-09,True
+P0183,Partner 0183,Baner,Wakad,18.564371,73.773134,Bicycle,Morning,491,5,0.000000,30,True,True,2024-11-27,True
+P0184,Partner 0184,Baner,Baner,,,Bicycle,Evening,373,5,0.000000,7,False,False,2025-06-17,True
+P0185,Partner 0185,Baner,Baner,,,Motorcycle,Evening,520,5,2.240000,62,False,False,2026-01-09,True
+P0186,Partner 0186,Baner,Baner,18.554234,73.777598,Scooter,Evening,611,12,2.340000,30,True,True,2025-09-11,True
+P0187,Partner 0187,Baner,Baner,,,Scooter,Evening,335,5,1.930000,24,True,False,2026-04-17,True
+P0188,Partner 0188,Baner,Baner,18.562623,73.781225,Motorcycle,Morning,701,8,2.380000,58,False,True,2026-06-16,True
+P0189,Partner 0189,Baner,Baner,18.566297,73.774398,Motorcycle,Evening,428,8,1.980000,11,True,True,2025-04-30,True
+P0190,Partner 0190,Baner,Baner,,,Scooter,Evening,629,5,2.650000,63,True,False,2025-07-11,True
+P0191,Partner 0191,Baner,Baner,18.567171,73.780812,Scooter,Afternoon,495,5,2.340000,34,False,True,2026-01-04,True
+P0192,Partner 0192,Wakad,Baner,18.599966,73.761878,Motorcycle,Morning,595,12,2.020000,41,False,True,2025-08-08,True
+P0193,Partner 0193,Baner,Baner,,,Motorcycle,Evening,471,20,2.720000,12,False,False,2025-06-23,True
+P0194,Partner 0194,Baner,Deccan,18.560421,73.778857,Scooter,Afternoon,678,20,2.310000,70,True,True,2025-07-20,True
+P0195,Partner 0195,Baner,Baner,,,Electric scooter,Evening,406,12,0.420000,52,False,False,2025-06-29,True
+P0196,Partner 0196,Baner,Baner,18.564436,73.778026,Scooter,Evening,572,8,1.920000,70,False,True,2024-08-19,True
+P0197,Partner 0197,Baner,Baner,,,Motorcycle,Afternoon,528,5,2.490000,47,False,False,2024-07-21,True
+P0198,Partner 0198,Baner,Baner,18.557961,73.788026,Motorcycle,Afternoon,349,8,2.650000,6,True,True,2025-01-21,True
+P0199,Partner 0199,Baner,Baner,18.550473,73.780553,Motorcycle,Afternoon,519,20,1.950000,13,True,True,2025-02-21,True
+P0200,Partner 0200,Baner,Baner,18.562865,73.780577,Scooter,Afternoon,300,8,2.070000,20,True,True,2025-11-07,True
+P0201,Partner 0201,Wakad,Wakad,18.593180,73.768693,Scooter,Evening,427,5,2.290000,10,True,True,2026-06-16,True
+P0202,Partner 0202,Wakad,Wakad,,,Motorcycle,Evening,544,3,2.400000,25,False,False,2026-01-05,True
+P0203,Partner 0203,Wakad,Hinjewadi,18.594637,73.761013,Motorcycle,Evening,624,10,2.140000,71,True,True,2026-04-26,True
+P0204,Partner 0204,Wakad,Wakad,18.589255,73.764177,Motorcycle,Evening,596,15,1.850000,52,True,True,2024-08-20,True
+P0205,Partner 0205,Wakad,Hinjewadi,18.598739,73.773079,Scooter,Afternoon,467,8,2.560000,11,True,True,2025-08-13,True
+P0206,Partner 0206,Wakad,Hinjewadi,18.602682,73.763201,Motorcycle,Afternoon,680,10,2.000000,52,True,True,2025-02-27,True
+P0207,Partner 0207,Wakad,Wakad,18.596025,73.766583,Electric scooter,Morning,527,8,0.450000,49,True,True,2025-12-22,True
+P0208,Partner 0208,Wakad,Wakad,18.599249,73.759541,Motorcycle,Morning,438,3,2.610000,66,False,True,2024-08-26,True
+P0209,Partner 0209,Wakad,Wakad,18.593811,73.761280,Motorcycle,Morning,630,20,2.410000,51,True,True,2025-10-24,True
+P0210,Partner 0210,Wakad,Wakad,18.602407,73.763181,Motorcycle,Evening,625,3,1.990000,66,True,True,2025-10-02,True
+P0211,Partner 0211,Wakad,Wakad,18.607258,73.762018,Bicycle,Afternoon,400,3,0.000000,24,True,True,2026-05-30,True
+P0212,Partner 0212,Wakad,Hinjewadi,,,Scooter,Evening,637,12,2.470000,61,False,False,2025-02-02,True
+P0213,Partner 0213,Wakad,Wakad,,,Motorcycle,Evening,432,3,2.460000,9,False,False,2026-06-07,True
+P0214,Partner 0214,Wakad,Wakad,18.603706,73.763763,Scooter,Afternoon,516,15,1.970000,58,False,True,2024-08-01,True
+P0215,Partner 0215,Wakad,Hinjewadi,18.594566,73.765322,Motorcycle,Morning,742,5,2.300000,31,False,True,2026-05-27,True
+P0216,Partner 0216,Wakad,Hinjewadi,,,Electric scooter,Evening,395,8,0.590000,18,False,False,2025-05-11,True
+P0217,Partner 0217,Hinjewadi,Wakad,18.592373,73.724132,Scooter,Morning,403,5,2.420000,42,False,True,2025-12-26,True
+P0218,Partner 0218,Wakad,Wakad,18.604472,73.767509,Bicycle,Morning,493,3,0.000000,19,False,True,2024-09-25,True
+P0219,Partner 0219,Wakad,Wakad,18.600787,73.762498,Scooter,Afternoon,504,12,2.570000,23,True,True,2025-12-28,True
+P0220,Partner 0220,Wakad,Wakad,,,Motorcycle,Morning,542,3,2.160000,49,False,False,2025-08-10,True
+P0221,Partner 0221,Wakad,Baner,18.598824,73.761778,Motorcycle,Evening,424,5,2.460000,32,False,True,2026-04-25,True
+P0222,Partner 0222,Wakad,Wakad,18.597619,73.768311,Motorcycle,Morning,603,5,2.170000,54,True,True,2025-06-05,True
+P0223,Partner 0223,Wakad,Wakad,18.595504,73.761639,Scooter,Morning,546,5,2.080000,21,False,True,2025-05-04,True
+P0224,Partner 0224,Wakad,Wakad,18.606666,73.761854,Scooter,Afternoon,487,12,1.790000,38,False,True,2025-08-16,True
+P0225,Partner 0225,Wakad,Hinjewadi,18.599488,73.755646,Electric scooter,Morning,571,10,0.550000,63,True,True,2026-05-30,True
+P0226,Partner 0226,Hinjewadi,Wakad,18.595448,73.720419,Scooter,Evening,516,15,1.900000,50,True,True,2026-04-25,True
+P0227,Partner 0227,Wakad,Baner,18.596991,73.768893,Motorcycle,Evening,374,5,1.840000,5,False,True,2025-01-23,True
+P0228,Partner 0228,Wakad,Kothrud,18.594438,73.764664,Motorcycle,Afternoon,655,20,2.320000,40,False,True,2025-08-25,True
+P0229,Partner 0229,Wakad,Wakad,18.598378,73.766529,Motorcycle,Afternoon,571,3,2.560000,65,True,True,2024-11-15,True
+P0230,Partner 0230,Wakad,Wakad,18.602351,73.762218,Motorcycle,Evening,300,3,2.000000,9,True,True,2025-05-14,True
+P0231,Partner 0231,Wakad,Wakad,18.604242,73.756856,Motorcycle,Morning,597,15,2.370000,42,True,True,2025-03-18,True
+P0232,Partner 0232,Wakad,Wakad,,,Motorcycle,Morning,527,12,2.660000,51,True,False,2024-11-07,True
+P0233,Partner 0233,Wakad,Wakad,18.600623,73.757783,Scooter,Evening,408,15,2.200000,1,False,True,2024-09-29,True
+P0234,Partner 0234,Wakad,Wakad,,,Scooter,Morning,574,3,2.390000,55,False,False,2025-12-24,True
+P0235,Partner 0235,Wakad,Wakad,18.597352,73.764816,Motorcycle,Afternoon,524,8,2.670000,26,False,True,2026-01-30,True
+P0236,Partner 0236,Hinjewadi,Wakad,18.595881,73.713727,Scooter,Morning,538,15,2.690000,19,False,True,2026-05-30,True
+P0237,Partner 0237,Wakad,Wakad,18.605657,73.762133,Motorcycle,Morning,523,12,1.990000,5,False,True,2025-07-04,True
+P0238,Partner 0238,Hinjewadi,Wakad,,,Motorcycle,Morning,737,12,2.360000,65,False,False,2025-01-10,True
+P0239,Partner 0239,Wakad,Baner,18.603435,73.765965,Motorcycle,Morning,597,12,2.330000,30,True,True,2026-03-25,True
+P0240,Partner 0240,Wakad,Hinjewadi,,,Scooter,Evening,403,5,1.770000,7,False,False,2026-05-22,True
+P0241,Partner 0241,Wakad,Shivajinagar,18.606413,73.760432,Scooter,Afternoon,493,15,2.360000,42,False,True,2025-09-07,True
+P0242,Partner 0242,Wakad,Wakad,18.594585,73.760113,Motorcycle,Afternoon,667,5,2.200000,62,False,True,2025-05-08,True
+P0243,Partner 0243,Hinjewadi,Wakad,18.587727,73.713879,Motorcycle,Afternoon,368,10,2.070000,61,True,True,2025-06-17,True
+P0244,Partner 0244,Wakad,Wakad,,,Electric scooter,Afternoon,453,10,0.460000,49,True,False,2024-08-09,True
+P0245,Partner 0245,Wakad,Deccan,18.599893,73.763282,Motorcycle,Evening,536,15,2.170000,37,True,True,2024-09-08,True
+P0246,Partner 0246,Wakad,Wakad,,,Motorcycle,Morning,499,3,2.570000,58,True,False,2024-12-01,True
+P0247,Partner 0247,Hinjewadi,Wakad,18.593384,73.720542,Electric scooter,Evening,373,20,0.420000,14,False,True,2026-06-07,True
+P0248,Partner 0248,Wakad,Wakad,,,Bicycle,Afternoon,582,5,0.000000,69,True,False,2026-05-22,True
+P0249,Partner 0249,Wakad,Wakad,18.600732,73.760020,Motorcycle,Afternoon,542,8,2.030000,66,False,True,2025-06-01,True
+P0250,Partner 0250,Wakad,Wakad,,,Motorcycle,Evening,375,8,2.710000,11,False,False,2026-05-27,True
+P0251,Partner 0251,Hinjewadi,Hinjewadi,18.595194,73.718332,Scooter,Evening,397,10,2.480000,10,False,True,2025-10-03,True
+P0252,Partner 0252,Hinjewadi,Hinjewadi,18.590566,73.722715,Bicycle,Morning,560,8,0.000000,37,True,True,2025-08-16,True
+P0253,Partner 0253,Hinjewadi,Hinjewadi,18.592428,73.728622,Scooter,Evening,528,10,1.730000,17,False,True,2025-12-25,True
+P0254,Partner 0254,Hinjewadi,Baner,18.589474,73.722612,Motorcycle,Afternoon,607,10,1.900000,33,False,True,2025-03-17,True
+P0255,Partner 0255,Hinjewadi,Baner,18.592428,73.711950,Electric scooter,Morning,386,12,0.290000,10,True,True,2024-09-03,True
+P0256,Partner 0256,Hinjewadi,Hinjewadi,18.596501,73.721920,Scooter,Evening,565,5,2.100000,61,False,True,2024-10-24,True
+P0257,Partner 0257,Hinjewadi,Hinjewadi,,,Motorcycle,Afternoon,673,5,2.210000,68,False,False,2024-08-22,True
+P0258,Partner 0258,Hinjewadi,Baner,18.593180,73.717201,Motorcycle,Evening,432,8,2.470000,3,True,True,2025-10-22,True
+P0259,Partner 0259,Hinjewadi,Hinjewadi,18.596149,73.716558,Electric scooter,Evening,678,12,0.570000,59,True,True,2025-10-22,True
+P0260,Partner 0260,Hinjewadi,Hinjewadi,18.591291,73.723775,Motorcycle,Evening,783,20,2.040000,72,False,True,2026-05-03,True
+P0261,Partner 0261,Hinjewadi,Hinjewadi,18.595720,73.716119,Motorcycle,Evening,648,10,2.520000,64,False,True,2024-11-14,True
+P0262,Partner 0262,Hinjewadi,Wakad,,,Electric scooter,Morning,629,5,0.480000,12,False,False,2024-10-30,True
+P0263,Partner 0263,Hinjewadi,Hinjewadi,,,Motorcycle,Morning,464,12,2.370000,30,False,False,2025-06-10,True
+P0264,Partner 0264,Hinjewadi,Hinjewadi,18.596434,73.713243,Electric scooter,Morning,361,8,0.270000,53,True,True,2025-05-14,True
+P0265,Partner 0265,Hinjewadi,Hinjewadi,18.589253,73.719492,Electric scooter,Afternoon,434,8,0.510000,44,False,True,2026-05-15,True
+P0266,Partner 0266,Hinjewadi,Hinjewadi,18.595149,73.726657,Scooter,Afternoon,379,5,1.960000,35,False,True,2025-06-28,True
+P0267,Partner 0267,Hinjewadi,Deccan,18.603023,73.720309,Motorcycle,Morning,667,20,2.670000,62,False,True,2025-02-21,True
+P0268,Partner 0268,Hinjewadi,Hinjewadi,,,Motorcycle,Afternoon,752,12,1.970000,28,True,False,2025-05-25,True
+P0269,Partner 0269,Hinjewadi,Hinjewadi,,,Motorcycle,Afternoon,568,5,2.300000,38,False,False,2024-07-18,True
+P0270,Partner 0270,Hinjewadi,Hinjewadi,18.594478,73.716280,Electric scooter,Afternoon,464,12,0.300000,40,True,True,2026-03-09,True
+P0271,Partner 0271,Hinjewadi,Hinjewadi,18.591544,73.719322,Motorcycle,Evening,536,5,2.330000,18,False,True,2025-02-08,True
+P0272,Partner 0272,Hinjewadi,Wakad,18.596833,73.726808,Motorcycle,Morning,580,5,2.300000,6,False,True,2024-07-19,True
+P0273,Partner 0273,Hinjewadi,Hinjewadi,,,Electric scooter,Afternoon,533,15,0.550000,37,False,False,2025-02-14,True
+P0274,Partner 0274,Hinjewadi,Hinjewadi,18.595702,73.718082,Scooter,Evening,300,15,2.380000,38,True,True,2026-05-23,True
+P0275,Partner 0275,Hinjewadi,Baner,,,Motorcycle,Afternoon,454,12,2.450000,3,True,False,2025-05-28,True
+P0276,Partner 0276,Hinjewadi,Hinjewadi,18.595421,73.722546,Scooter,Afternoon,435,3,2.390000,52,False,True,2025-06-08,True
+P0277,Partner 0277,Hinjewadi,Hinjewadi,,,Electric scooter,Afternoon,418,3,0.450000,28,False,False,2025-06-16,True
+P0278,Partner 0278,Hinjewadi,Baner,18.599273,73.723046,Motorcycle,Evening,637,12,2.130000,35,True,True,2025-05-16,True
+P0279,Partner 0279,Hinjewadi,Hinjewadi,18.595435,73.718657,Scooter,Morning,414,3,1.980000,55,True,True,2025-04-28,True
+P0280,Partner 0280,Hinjewadi,Hinjewadi,,,Bicycle,Evening,656,10,0.000000,67,True,False,2024-09-01,True
+P0281,Partner 0281,Hinjewadi,Baner,18.596933,73.713802,Scooter,Afternoon,382,12,2.340000,16,True,True,2024-08-14,True
+P0282,Partner 0282,Hinjewadi,Hinjewadi,18.594740,73.723539,Motorcycle,Morning,652,3,2.390000,64,True,True,2026-01-15,True
+P0283,Partner 0283,Hinjewadi,Hinjewadi,,,Motorcycle,Evening,540,8,2.560000,56,True,False,2025-12-16,True
+P0284,Partner 0284,Hinjewadi,Hinjewadi,18.592259,73.723918,Motorcycle,Afternoon,690,12,2.210000,60,False,True,2026-04-03,True
+P0285,Partner 0285,Hinjewadi,Hinjewadi,18.594602,73.719185,Motorcycle,Morning,504,3,2.020000,40,False,True,2026-04-07,True
+P0286,Partner 0286,Hinjewadi,Hinjewadi,18.591781,73.723952,Scooter,Afternoon,528,3,1.920000,29,True,True,2026-06-14,True
+P0287,Partner 0287,Hinjewadi,Wakad,18.601094,73.717929,Motorcycle,Morning,355,5,2.770000,7,True,True,2025-09-14,True
+P0288,Partner 0288,Hinjewadi,Baner,,,Motorcycle,Evening,521,8,2.450000,10,False,False,2025-11-28,True
+P0289,Partner 0289,Hinjewadi,Wakad,18.587723,73.720534,Motorcycle,Evening,487,10,2.040000,10,False,True,2025-12-30,True
+P0290,Partner 0290,Hinjewadi,Hinjewadi,18.601249,73.721261,Scooter,Afternoon,769,20,2.380000,30,False,True,2025-05-04,True
+P0291,Partner 0291,Hinjewadi,Hinjewadi,,,Scooter,Morning,412,5,2.170000,50,True,False,2025-01-16,True
+P0292,Partner 0292,Hinjewadi,Hinjewadi,18.598782,73.726321,Motorcycle,Morning,535,3,2.220000,9,False,True,2025-11-10,True
+P0293,Partner 0293,Hinjewadi,Hinjewadi,18.585131,73.717380,Motorcycle,Morning,561,5,1.960000,69,False,True,2025-06-19,True
+P0294,Partner 0294,Hinjewadi,Hinjewadi,18.592095,73.724041,Motorcycle,Morning,582,3,2.370000,72,True,True,2026-02-20,True
+P0295,Partner 0295,Hinjewadi,Hinjewadi,,,Scooter,Evening,511,20,2.410000,47,False,False,2026-01-26,True
+P0296,Partner 0296,Hinjewadi,Hinjewadi,18.594661,73.719664,Motorcycle,Afternoon,498,5,2.350000,68,False,True,2026-03-08,True
+P0297,Partner 0297,Hinjewadi,Hinjewadi,18.591708,73.714030,Motorcycle,Morning,700,8,2.780000,57,False,True,2025-01-05,True
+P0298,Partner 0298,Hinjewadi,Hinjewadi,18.587720,73.713922,Motorcycle,Morning,559,5,1.880000,55,False,True,2025-01-07,True
+P0299,Partner 0299,Hinjewadi,Hinjewadi,18.602885,73.724134,Motorcycle,Afternoon,362,12,2.030000,64,True,True,2025-09-18,True
+P0300,Partner 0300,Hinjewadi,Hinjewadi,18.596574,73.715987,Scooter,Afternoon,401,10,2.080000,34,True,True,2024-12-10,True
+P0301,Partner 0301,Viman Nagar,Deccan,18.566701,73.912681,Scooter,Afternoon,439,20,2.080000,17,False,True,2024-09-04,True
+P0302,Partner 0302,Viman Nagar,Viman Nagar,18.566580,73.922246,Electric scooter,Afternoon,495,20,0.280000,32,False,True,2024-11-15,True
+P0303,Partner 0303,Viman Nagar,Viman Nagar,18.566176,73.914899,Scooter,Morning,402,8,2.140000,10,True,True,2026-01-06,True
+P0304,Partner 0304,Viman Nagar,Viman Nagar,,,Scooter,Evening,524,8,1.720000,27,False,False,2025-06-14,True
+P0305,Partner 0305,Viman Nagar,Hadapsar,18.565795,73.918977,Motorcycle,Afternoon,460,15,1.910000,24,False,True,2026-01-03,True
+P0306,Partner 0306,Viman Nagar,Viman Nagar,18.571641,73.909196,Electric scooter,Morning,300,8,0.570000,12,True,True,2024-10-27,True
+P0307,Partner 0307,Viman Nagar,Viman Nagar,18.568549,73.911550,Motorcycle,Evening,517,3,2.760000,33,False,True,2025-02-08,True
+P0308,Partner 0308,Viman Nagar,Viman Nagar,18.563376,73.921907,Motorcycle,Afternoon,681,8,2.510000,43,True,True,2025-03-16,True
+P0309,Partner 0309,Viman Nagar,Viman Nagar,18.565479,73.914080,Motorcycle,Morning,470,10,2.250000,46,False,True,2026-05-18,True
+P0310,Partner 0310,Viman Nagar,Viman Nagar,,,Scooter,Morning,457,5,2.600000,39,False,False,2026-04-22,True
+P0311,Partner 0311,Hadapsar,Viman Nagar,,,Motorcycle,Morning,788,15,2.100000,52,True,False,2025-04-29,True
+P0312,Partner 0312,Viman Nagar,Viman Nagar,,,Scooter,Morning,437,15,2.560000,21,True,False,2026-02-19,True
+P0313,Partner 0313,Viman Nagar,Viman Nagar,18.567577,73.912622,Bicycle,Morning,384,5,0.000000,43,False,True,2025-07-31,True
+P0314,Partner 0314,Viman Nagar,Kharadi,18.572519,73.916559,Motorcycle,Afternoon,730,5,1.880000,58,False,True,2025-04-23,True
+P0315,Partner 0315,Viman Nagar,Viman Nagar,18.560517,73.919345,Motorcycle,Evening,585,20,2.310000,49,True,True,2025-04-08,True
+P0316,Partner 0316,Viman Nagar,Viman Nagar,18.571543,73.906131,Motorcycle,Morning,478,5,2.090000,21,False,True,2026-02-11,True
+P0317,Partner 0317,Hadapsar,Viman Nagar,18.493579,73.921109,Bicycle,Evening,533,10,0.000000,40,False,True,2025-06-10,True
+P0318,Partner 0318,Hadapsar,Viman Nagar,18.491499,73.920328,Motorcycle,Evening,572,10,2.150000,30,False,True,2026-02-26,True
+P0319,Partner 0319,Viman Nagar,Kharadi,18.566389,73.912798,Motorcycle,Morning,532,5,2.070000,39,True,True,2024-11-24,True
+P0320,Partner 0320,Viman Nagar,Viman Nagar,18.559645,73.912947,Scooter,Afternoon,374,12,1.810000,50,True,True,2026-03-28,True
+P0321,Partner 0321,Viman Nagar,Kharadi,18.564758,73.915954,Electric scooter,Morning,433,5,0.450000,52,False,True,2024-09-08,True
+P0322,Partner 0322,Viman Nagar,Hadapsar,,,Scooter,Evening,501,8,2.670000,37,True,False,2025-05-29,True
+P0323,Partner 0323,Viman Nagar,Viman Nagar,18.572350,73.913898,Motorcycle,Morning,497,12,2.500000,35,True,True,2025-11-29,True
+P0324,Partner 0324,Viman Nagar,Viman Nagar,,,Bicycle,Morning,550,5,0.000000,23,False,False,2026-03-23,True
+P0325,Partner 0325,Viman Nagar,Hadapsar,,,Scooter,Afternoon,450,12,2.230000,10,True,False,2025-11-10,True
+P0326,Partner 0326,Viman Nagar,Viman Nagar,18.561798,73.907050,Scooter,Afternoon,561,5,1.790000,48,False,True,2026-03-28,True
+P0327,Partner 0327,Hadapsar,Viman Nagar,18.497038,73.923452,Scooter,Afternoon,346,10,2.180000,9,True,True,2026-06-12,True
+P0328,Partner 0328,Viman Nagar,Deccan,18.567553,73.912378,Scooter,Afternoon,353,20,1.770000,8,False,True,2024-08-28,True
+P0329,Partner 0329,Viman Nagar,Viman Nagar,,,Motorcycle,Morning,570,5,1.890000,39,True,False,2024-12-09,True
+P0330,Partner 0330,Hadapsar,Viman Nagar,,,Scooter,Afternoon,362,12,2.550000,44,False,False,2024-10-01,True
+P0331,Partner 0331,Viman Nagar,Viman Nagar,18.564064,73.915653,Scooter,Morning,575,5,2.580000,58,False,True,2025-12-03,True
+P0332,Partner 0332,Viman Nagar,Viman Nagar,18.568511,73.905029,Scooter,Afternoon,409,5,2.470000,24,True,True,2025-11-06,True
+P0333,Partner 0333,Viman Nagar,Viman Nagar,18.562793,73.910644,Scooter,Morning,544,3,2.380000,12,False,True,2025-03-08,True
+P0334,Partner 0334,Hadapsar,Viman Nagar,18.499941,73.923013,Motorcycle,Evening,446,10,2.240000,25,False,True,2026-06-30,True
+P0335,Partner 0335,Viman Nagar,Viman Nagar,18.566976,73.911906,Scooter,Afternoon,694,5,2.650000,2,False,True,2025-12-07,True
+P0336,Partner 0336,Viman Nagar,Viman Nagar,18.557369,73.916041,Motorcycle,Evening,708,5,1.940000,67,True,True,2025-09-19,True
+P0337,Partner 0337,Viman Nagar,Kharadi,18.562117,73.906042,Motorcycle,Afternoon,507,12,2.630000,5,False,True,2025-08-18,True
+P0338,Partner 0338,Viman Nagar,Viman Nagar,18.570917,73.915601,Scooter,Afternoon,464,12,1.830000,39,True,True,2025-06-28,True
+P0339,Partner 0339,Viman Nagar,Hadapsar,18.572207,73.905037,Motorcycle,Afternoon,475,10,2.460000,8,True,True,2025-09-15,True
+P0340,Partner 0340,Hadapsar,Viman Nagar,,,Scooter,Morning,499,15,2.260000,65,True,False,2024-07-23,True
+P0341,Partner 0341,Hadapsar,Viman Nagar,18.506346,73.928763,Motorcycle,Evening,521,8,2.160000,41,False,True,2026-04-19,True
+P0342,Partner 0342,Viman Nagar,Viman Nagar,,,Scooter,Morning,447,12,2.260000,46,False,False,2026-07-01,True
+P0343,Partner 0343,Viman Nagar,Kharadi,18.558568,73.914836,Electric scooter,Morning,456,20,0.250000,28,False,True,2025-12-06,True
+P0344,Partner 0344,Viman Nagar,Viman Nagar,,,Scooter,Afternoon,599,8,2.150000,57,False,False,2024-12-07,True
+P0345,Partner 0345,Viman Nagar,Shivajinagar,,,Scooter,Evening,413,8,2.140000,66,False,False,2025-10-30,True
+P0346,Partner 0346,Viman Nagar,Shivajinagar,,,Motorcycle,Afternoon,568,12,2.300000,49,False,False,2025-12-02,True
+P0347,Partner 0347,Viman Nagar,Viman Nagar,,,Scooter,Evening,541,10,2.460000,24,False,False,2025-09-22,True
+P0348,Partner 0348,Viman Nagar,Viman Nagar,18.560414,73.912338,Electric scooter,Morning,651,3,0.490000,30,False,True,2025-08-01,True
+P0349,Partner 0349,Hadapsar,Viman Nagar,,,Scooter,Afternoon,577,20,1.870000,67,False,False,2026-05-12,True
+P0350,Partner 0350,Hadapsar,Viman Nagar,18.499139,73.924791,Motorcycle,Afternoon,608,15,1.950000,27,True,True,2024-11-05,True
+P0351,Partner 0351,Hadapsar,Hadapsar,18.500636,73.934277,Scooter,Morning,365,8,1.850000,3,False,True,2026-01-16,True
+P0352,Partner 0352,Hadapsar,Hadapsar,18.494408,73.926271,Bicycle,Afternoon,300,15,0.000000,11,False,True,2026-04-10,True
+P0353,Partner 0353,Hadapsar,Hadapsar,18.491107,73.925695,Bicycle,Afternoon,534,8,0.000000,63,False,True,2025-06-28,True
+P0354,Partner 0354,Hadapsar,Kharadi,,,Electric scooter,Afternoon,489,10,0.550000,13,True,False,2026-06-20,True
+P0355,Partner 0355,Hadapsar,Hadapsar,18.497357,73.930197,Motorcycle,Morning,619,12,2.620000,30,False,True,2025-12-29,True
+P0356,Partner 0356,Hadapsar,Hadapsar,,,Bicycle,Evening,410,12,0.000000,5,True,False,2024-09-22,True
+P0357,Partner 0357,Hadapsar,Hadapsar,,,Motorcycle,Afternoon,467,12,2.610000,34,False,False,2026-04-30,True
+P0358,Partner 0358,Hadapsar,Kharadi,18.501760,73.928124,Scooter,Afternoon,473,15,1.920000,32,True,True,2024-08-27,True
+P0359,Partner 0359,Hadapsar,Hadapsar,18.496720,73.923030,Electric scooter,Evening,538,5,0.460000,10,True,True,2025-05-14,True
+P0360,Partner 0360,Hadapsar,Viman Nagar,18.502025,73.921158,Scooter,Evening,546,8,2.260000,45,False,True,2024-12-20,True
+P0361,Partner 0361,Hadapsar,Hadapsar,,,Scooter,Afternoon,356,5,2.120000,34,True,False,2025-05-03,True
+P0362,Partner 0362,Hadapsar,Hadapsar,18.499802,73.924878,Motorcycle,Evening,477,12,1.850000,60,True,True,2025-03-05,True
+P0363,Partner 0363,Hadapsar,Hadapsar,18.498576,73.928081,Motorcycle,Evening,647,5,2.120000,63,False,True,2026-05-03,True
+P0364,Partner 0364,Hadapsar,Hadapsar,,,Electric scooter,Morning,528,3,0.490000,30,True,False,2025-09-22,True
+P0365,Partner 0365,Hadapsar,Hadapsar,18.496409,73.922892,Motorcycle,Afternoon,617,5,2.150000,67,False,True,2024-12-09,True
+P0366,Partner 0366,Hadapsar,Hadapsar,,,Motorcycle,Afternoon,639,5,2.230000,23,True,False,2025-01-24,True
+P0367,Partner 0367,Hadapsar,Viman Nagar,18.498823,73.925082,Motorcycle,Evening,622,8,2.340000,44,True,True,2026-01-11,True
+P0368,Partner 0368,Hadapsar,Hadapsar,18.499844,73.935268,Scooter,Afternoon,524,3,2.380000,39,False,True,2026-05-19,True
+P0369,Partner 0369,Hadapsar,Viman Nagar,,,Scooter,Evening,404,8,2.690000,42,False,False,2025-01-04,True
+P0370,Partner 0370,Hadapsar,Shivajinagar,18.492735,73.924932,Electric scooter,Evening,549,12,0.400000,52,True,True,2024-11-18,True
+P0371,Partner 0371,Hadapsar,Kharadi,,,Bicycle,Evening,611,12,0.000000,32,False,False,2025-05-15,True
+P0372,Partner 0372,Hadapsar,Hadapsar,,,Scooter,Morning,448,5,1.910000,12,False,False,2025-08-02,True
+P0373,Partner 0373,Hadapsar,Hadapsar,18.496150,73.934537,Motorcycle,Morning,428,3,1.880000,54,True,True,2025-06-28,True
+P0374,Partner 0374,Hadapsar,Hadapsar,18.504419,73.934329,Bicycle,Morning,728,8,0.000000,54,True,True,2025-07-23,True
+P0375,Partner 0375,Hadapsar,Hadapsar,18.497505,73.922209,Scooter,Afternoon,482,3,2.640000,27,False,True,2024-08-08,True
+P0376,Partner 0376,Hadapsar,Kharadi,18.507256,73.923612,Motorcycle,Afternoon,421,8,2.640000,20,False,True,2024-08-29,True
+P0377,Partner 0377,Hadapsar,Hadapsar,18.500813,73.933222,Motorcycle,Morning,601,20,1.820000,38,False,True,2024-11-13,True
+P0378,Partner 0378,Hadapsar,Shivajinagar,18.499663,73.926212,Motorcycle,Morning,564,10,1.980000,30,False,True,2025-12-17,True
+P0379,Partner 0379,Hadapsar,Viman Nagar,18.497827,73.924853,Motorcycle,Afternoon,622,10,2.230000,58,True,True,2025-11-20,True
+P0380,Partner 0380,Hadapsar,Viman Nagar,18.505191,73.926780,Scooter,Morning,378,12,2.240000,56,False,True,2025-12-08,True
+P0381,Partner 0381,Hadapsar,Hadapsar,18.495016,73.926491,Motorcycle,Evening,552,10,2.240000,52,True,True,2025-02-23,True
+P0382,Partner 0382,Hadapsar,Hadapsar,18.505782,73.923870,Scooter,Evening,363,12,2.430000,58,True,True,2025-03-29,True
+P0383,Partner 0383,Hadapsar,Hadapsar,18.496054,73.922840,Motorcycle,Afternoon,538,8,2.600000,10,True,True,2025-08-20,True
+P0384,Partner 0384,Hadapsar,Hadapsar,18.495060,73.934857,Scooter,Afternoon,431,3,1.960000,5,True,True,2026-03-04,True
+P0385,Partner 0385,Hadapsar,Hadapsar,18.490656,73.931295,Motorcycle,Afternoon,415,5,2.750000,10,False,True,2026-06-17,True
+P0386,Partner 0386,Hadapsar,Hadapsar,,,Motorcycle,Evening,664,12,2.790000,52,True,False,2026-04-30,True
+P0387,Partner 0387,Hadapsar,Hadapsar,18.504529,73.922898,Scooter,Afternoon,375,5,2.010000,2,True,True,2025-09-16,True
+P0388,Partner 0388,Hadapsar,Karve Nagar,18.497455,73.921788,Electric scooter,Morning,642,12,0.560000,38,True,True,2025-06-03,True
+P0389,Partner 0389,Hadapsar,Hadapsar,18.496042,73.925172,Scooter,Afternoon,371,15,2.360000,37,False,True,2024-12-22,True
+P0390,Partner 0390,Hadapsar,Viman Nagar,18.502244,73.920262,Motorcycle,Afternoon,338,8,2.710000,15,False,True,2025-03-19,True
+P0391,Partner 0391,Hadapsar,Hadapsar,18.497215,73.922343,Scooter,Evening,511,3,1.790000,26,False,True,2026-05-10,True
+P0392,Partner 0392,Hadapsar,Hadapsar,18.500464,73.924599,Motorcycle,Evening,542,5,2.230000,13,False,True,2025-11-03,True
+P0393,Partner 0393,Hadapsar,Hadapsar,,,Bicycle,Afternoon,545,3,0.000000,48,True,False,2026-04-16,True
+P0394,Partner 0394,Hadapsar,Hadapsar,18.498150,73.925618,Motorcycle,Morning,369,12,2.230000,23,True,True,2026-05-12,True
+P0395,Partner 0395,Hadapsar,Hadapsar,18.501818,73.926471,Motorcycle,Afternoon,604,10,2.290000,70,False,True,2025-03-19,True
+P0396,Partner 0396,Hadapsar,Hadapsar,18.496918,73.926174,Bicycle,Evening,405,5,0.000000,32,True,True,2025-07-27,True
+P0397,Partner 0397,Hadapsar,Hadapsar,18.499989,73.925950,Scooter,Morning,301,3,2.040000,9,False,True,2026-02-22,True
+P0398,Partner 0398,Hadapsar,Hadapsar,18.502591,73.930208,Motorcycle,Morning,547,5,2.410000,26,False,True,2025-12-07,True
+P0399,Partner 0399,Hadapsar,Hadapsar,18.496686,73.926502,Motorcycle,Afternoon,541,3,2.520000,65,False,True,2026-01-23,True
+P0400,Partner 0400,Hadapsar,Karve Nagar,18.492515,73.926523,Bicycle,Evening,606,12,0.000000,28,False,True,2025-06-29,True
+P0401,Partner 0401,Shivajinagar,Shivajinagar,18.524180,73.853812,Electric scooter,Evening,504,5,0.400000,46,False,True,2025-06-25,True
+P0402,Partner 0402,Shivajinagar,Shivajinagar,18.528534,73.849803,Scooter,Afternoon,353,8,2.650000,13,False,True,2025-03-07,True
+P0403,Partner 0403,Shivajinagar,Shivajinagar,,,Motorcycle,Evening,420,15,2.600000,32,True,False,2025-07-17,True
+P0404,Partner 0404,Shivajinagar,Shivajinagar,,,Motorcycle,Evening,629,10,2.500000,59,False,False,2024-09-14,True
+P0405,Partner 0405,Shivajinagar,Shivajinagar,18.527941,73.843604,Scooter,Afternoon,346,8,1.860000,28,True,True,2024-08-29,True
+P0406,Partner 0406,Shivajinagar,Shivajinagar,18.521265,73.844935,Scooter,Evening,618,12,1.770000,49,False,True,2026-02-23,True
+P0407,Partner 0407,Shivajinagar,Shivajinagar,18.526038,73.842806,Scooter,Morning,580,5,2.610000,55,False,True,2025-08-19,True
+P0408,Partner 0408,Shivajinagar,Viman Nagar,18.537223,73.843313,Scooter,Evening,364,8,2.020000,6,False,True,2025-04-13,True
+P0409,Partner 0409,Shivajinagar,Shivajinagar,18.526851,73.856035,Scooter,Afternoon,475,12,2.650000,40,False,True,2024-12-04,True
+P0410,Partner 0410,Shivajinagar,Shivajinagar,18.537642,73.842625,Scooter,Afternoon,441,5,2.330000,28,False,True,2026-05-26,True
+P0411,Partner 0411,Shivajinagar,Shivajinagar,,,Scooter,Evening,452,3,2.500000,46,True,False,2025-09-23,True
+P0412,Partner 0412,Shivajinagar,Shivajinagar,18.523887,73.850441,Scooter,Afternoon,472,8,1.950000,2,True,True,2025-07-13,True
+P0413,Partner 0413,Shivajinagar,Shivajinagar,,,Motorcycle,Afternoon,497,10,2.250000,16,False,False,2026-02-02,True
+P0414,Partner 0414,Shivajinagar,Shivajinagar,18.530069,73.847783,Scooter,Evening,353,8,2.160000,20,False,True,2024-10-03,True
+P0415,Partner 0415,Shivajinagar,Kothrud,18.524785,73.838552,Electric scooter,Morning,410,5,0.500000,40,True,True,2024-12-23,True
+P0416,Partner 0416,Shivajinagar,Deccan,18.529458,73.847451,Motorcycle,Afternoon,536,15,2.520000,7,True,True,2024-07-15,True
+P0417,Partner 0417,Shivajinagar,Shivajinagar,,,Motorcycle,Evening,649,10,1.900000,49,False,False,2026-02-04,True
+P0418,Partner 0418,Shivajinagar,Kothrud,18.529590,73.847753,Motorcycle,Morning,595,12,2.500000,17,False,True,2025-10-18,True
+P0419,Partner 0419,Shivajinagar,Shivajinagar,18.526541,73.837647,Motorcycle,Afternoon,426,5,1.810000,8,True,True,2025-01-10,True
+P0420,Partner 0420,Shivajinagar,Shivajinagar,18.530383,73.853669,Bicycle,Afternoon,658,15,0.000000,50,True,True,2026-06-08,True
+P0421,Partner 0421,Shivajinagar,Shivajinagar,,,Scooter,Evening,678,5,2.360000,56,True,False,2025-03-31,True
+P0422,Partner 0422,Shivajinagar,Deccan,,,Motorcycle,Evening,404,10,2.000000,19,True,False,2025-04-23,True
+P0423,Partner 0423,Shivajinagar,Shivajinagar,,,Motorcycle,Evening,414,5,1.830000,40,False,False,2025-08-01,True
+P0424,Partner 0424,Shivajinagar,Shivajinagar,,,Scooter,Afternoon,542,15,2.210000,20,False,False,2025-11-13,True
+P0425,Partner 0425,Shivajinagar,Baner,,,Electric scooter,Morning,508,12,0.320000,34,False,False,2024-10-08,True
+P0426,Partner 0426,Shivajinagar,Deccan,18.535104,73.852413,Electric scooter,Evening,307,5,0.300000,0,False,True,2024-09-19,True
+P0427,Partner 0427,Shivajinagar,Shivajinagar,18.529590,73.846729,Electric scooter,Evening,300,10,0.390000,15,False,True,2025-08-15,True
+P0428,Partner 0428,Shivajinagar,Deccan,,,Motorcycle,Morning,562,8,1.810000,14,False,False,2026-04-02,True
+P0429,Partner 0429,Shivajinagar,Shivajinagar,,,Motorcycle,Morning,642,10,2.620000,25,False,False,2025-12-11,True
+P0430,Partner 0430,Shivajinagar,Hadapsar,,,Scooter,Morning,389,12,2.320000,28,False,False,2025-02-27,True
+P0431,Partner 0431,Shivajinagar,Deccan,,,Bicycle,Morning,640,3,0.000000,68,True,False,2026-04-19,True
+P0432,Partner 0432,Shivajinagar,Shivajinagar,18.529902,73.847348,Electric scooter,Morning,300,15,0.290000,4,True,True,2026-06-19,True
+P0433,Partner 0433,Shivajinagar,Kharadi,,,Scooter,Morning,680,12,2.530000,55,False,False,2025-05-26,True
+P0434,Partner 0434,Shivajinagar,Deccan,18.526726,73.856967,Scooter,Evening,485,3,2.440000,51,False,True,2026-01-08,True
+P0435,Partner 0435,Shivajinagar,Shivajinagar,18.534412,73.852662,Scooter,Morning,495,12,1.980000,48,True,True,2024-10-06,True
+P0436,Partner 0436,Shivajinagar,Shivajinagar,,,Motorcycle,Evening,455,10,2.700000,16,True,False,2026-06-13,True
+P0437,Partner 0437,Shivajinagar,Karve Nagar,,,Motorcycle,Afternoon,531,8,1.950000,60,False,False,2025-01-29,True
+P0438,Partner 0438,Shivajinagar,Shivajinagar,18.532641,73.851972,Scooter,Evening,353,10,1.860000,14,False,True,2024-10-29,True
+P0439,Partner 0439,Shivajinagar,Shivajinagar,18.536167,73.844154,Motorcycle,Afternoon,798,3,2.680000,55,False,True,2026-03-06,True
+P0440,Partner 0440,Shivajinagar,Shivajinagar,,,Scooter,Morning,383,5,1.710000,3,True,False,2025-12-05,True
+P0441,Partner 0441,Shivajinagar,Shivajinagar,18.526000,73.851970,Motorcycle,Evening,418,5,1.940000,10,False,True,2026-01-12,True
+P0442,Partner 0442,Shivajinagar,Shivajinagar,18.533491,73.841781,Motorcycle,Morning,511,15,2.100000,22,True,True,2025-10-25,True
+P0443,Partner 0443,Shivajinagar,Karve Nagar,18.526368,73.847697,Scooter,Evening,300,15,1.720000,8,False,True,2026-03-29,True
+P0444,Partner 0444,Shivajinagar,Shivajinagar,18.528931,73.846379,Motorcycle,Afternoon,547,10,2.620000,53,False,True,2025-09-01,True
+P0445,Partner 0445,Shivajinagar,Shivajinagar,18.537587,73.847027,Motorcycle,Morning,485,5,2.710000,23,True,True,2024-09-05,True
+P0446,Partner 0446,Shivajinagar,Shivajinagar,18.531933,73.844800,Bicycle,Evening,456,8,0.000000,32,True,True,2025-08-05,True
+P0447,Partner 0447,Shivajinagar,Shivajinagar,,,Motorcycle,Afternoon,566,15,2.090000,57,False,False,2024-12-27,True
+P0448,Partner 0448,Shivajinagar,Shivajinagar,18.526630,73.847955,Scooter,Evening,403,20,2.560000,6,False,True,2024-12-24,True
+P0449,Partner 0449,Shivajinagar,Shivajinagar,18.532333,73.851802,Scooter,Afternoon,496,8,2.020000,33,False,True,2025-01-06,True
+P0450,Partner 0450,Shivajinagar,Shivajinagar,18.529177,73.852137,Scooter,Evening,559,5,1.950000,53,False,True,2026-05-01,True
+P0451,Partner 0451,Kharadi,Kharadi,,,Scooter,Afternoon,553,12,1.930000,56,True,False,2024-07-16,True
+P0452,Partner 0452,Kharadi,Kharadi,18.550323,73.933779,Electric scooter,Morning,484,10,0.300000,7,False,True,2025-10-11,True
+P0453,Partner 0453,Kharadi,Kharadi,18.550856,73.945684,Scooter,Morning,428,8,1.980000,2,True,True,2026-01-25,True
+P0454,Partner 0454,Kharadi,Kharadi,,,Scooter,Afternoon,517,10,2.420000,28,True,False,2026-06-14,True
+P0455,Partner 0455,Viman Nagar,Kharadi,18.570463,73.920960,Motorcycle,Morning,676,5,2.350000,67,True,True,2025-05-13,True
+P0456,Partner 0456,Kharadi,Hadapsar,18.558573,73.939305,Scooter,Evening,542,8,1.780000,49,False,True,2025-02-28,True
+P0457,Partner 0457,Viman Nagar,Kharadi,18.566396,73.909502,Electric scooter,Morning,451,10,0.330000,63,True,True,2025-07-09,True
+P0458,Partner 0458,Kharadi,Kharadi,18.548006,73.937360,Scooter,Evening,443,20,2.620000,14,False,True,2025-03-25,True
+P0459,Partner 0459,Kharadi,Hadapsar,18.557654,73.927000,Motorcycle,Afternoon,537,8,2.480000,15,True,True,2025-01-28,True
+P0460,Partner 0460,Kharadi,Kharadi,18.552197,73.940673,Bicycle,Afternoon,502,5,0.000000,54,False,True,2025-03-29,True
+P0461,Partner 0461,Viman Nagar,Kharadi,18.560510,73.903261,Scooter,Morning,418,15,2.030000,7,True,True,2025-06-12,True
+P0462,Partner 0462,Kharadi,Kharadi,18.551807,73.937643,Motorcycle,Afternoon,551,8,2.270000,31,False,True,2026-06-03,True
+P0463,Partner 0463,Kharadi,Kharadi,18.553872,73.926231,Motorcycle,Afternoon,760,5,1.920000,72,False,True,2025-03-11,True
+P0464,Partner 0464,Kharadi,Kharadi,18.557291,73.931179,Scooter,Afternoon,513,3,1.780000,31,True,True,2025-05-10,True
+P0465,Partner 0465,Kharadi,Kharadi,18.554414,73.935798,Motorcycle,Morning,300,15,2.460000,59,True,True,2025-02-28,True
+P0466,Partner 0466,Kharadi,Viman Nagar,,,Motorcycle,Morning,533,3,2.560000,24,False,False,2025-01-17,True
+P0467,Partner 0467,Kharadi,Kharadi,18.555687,73.928625,Motorcycle,Afternoon,656,12,2.470000,33,False,True,2025-09-02,True
+P0468,Partner 0468,Kharadi,Shivajinagar,18.553776,73.938255,Motorcycle,Afternoon,495,12,1.890000,32,True,True,2025-07-06,True
+P0469,Partner 0469,Viman Nagar,Kharadi,18.559893,73.913748,Motorcycle,Afternoon,523,12,2.140000,30,True,True,2025-05-02,True
+P0470,Partner 0470,Kharadi,Kharadi,18.550405,73.936031,Electric scooter,Afternoon,365,10,0.340000,10,True,True,2026-05-20,True
+P0471,Partner 0471,Kharadi,Kharadi,18.550758,73.925055,Scooter,Afternoon,456,15,1.750000,25,True,True,2026-03-29,True
+P0472,Partner 0472,Kharadi,Kharadi,18.550238,73.935298,Scooter,Morning,304,12,2.570000,15,False,True,2024-09-08,True
+P0473,Partner 0473,Kharadi,Kharadi,,,Scooter,Evening,447,8,2.120000,46,False,False,2024-07-19,True
+P0474,Partner 0474,Kharadi,Shivajinagar,18.550323,73.939991,Scooter,Morning,571,10,2.270000,53,True,True,2026-01-28,True
+P0475,Partner 0475,Kharadi,Kharadi,18.549915,73.935530,Motorcycle,Afternoon,497,3,2.080000,47,False,True,2024-12-23,True
+P0476,Partner 0476,Kharadi,Kharadi,,,Electric scooter,Morning,512,15,0.360000,51,True,False,2025-01-08,True
+P0477,Partner 0477,Kharadi,Kharadi,,,Motorcycle,Morning,462,3,1.980000,49,False,False,2024-07-12,True
+P0478,Partner 0478,Kharadi,Kharadi,18.550115,73.935222,Electric scooter,Afternoon,334,12,0.510000,5,False,True,2025-09-10,True
+P0479,Partner 0479,Kharadi,Kharadi,18.542185,73.939489,Motorcycle,Afternoon,601,10,2.040000,31,False,True,2025-01-28,True
+P0480,Partner 0480,Kharadi,Kharadi,18.544679,73.939131,Scooter,Evening,621,12,1.880000,71,False,True,2025-09-06,True
+P0481,Partner 0481,Kharadi,Kharadi,,,Motorcycle,Morning,635,5,2.630000,66,True,False,2024-10-02,True
+P0482,Partner 0482,Kharadi,Viman Nagar,18.547277,73.938034,Motorcycle,Afternoon,506,5,1.940000,31,False,True,2026-04-07,True
+P0483,Partner 0483,Kharadi,Viman Nagar,18.552248,73.934571,Scooter,Morning,531,5,2.330000,58,False,True,2025-04-16,True
+P0484,Partner 0484,Kharadi,Kharadi,,,Scooter,Morning,325,15,1.820000,43,False,False,2025-12-02,True
+P0485,Partner 0485,Viman Nagar,Kharadi,18.565364,73.904435,Scooter,Evening,487,8,1.920000,32,True,True,2025-05-14,True
+P0486,Partner 0486,Kharadi,Kharadi,18.553441,73.931901,Electric scooter,Afternoon,419,5,0.290000,7,True,True,2025-02-16,True
+P0487,Partner 0487,Kharadi,Kharadi,18.543724,73.935919,Motorcycle,Evening,601,5,2.310000,72,True,True,2025-04-09,True
+P0488,Partner 0488,Kharadi,Kharadi,,,Scooter,Morning,645,5,2.270000,24,True,False,2024-10-06,True
+P0489,Partner 0489,Viman Nagar,Kharadi,18.566829,73.912787,Electric scooter,Evening,472,5,0.510000,49,True,True,2026-04-07,True
+P0490,Partner 0490,Kharadi,Kharadi,18.541924,73.936545,Motorcycle,Afternoon,506,8,2.020000,47,False,True,2025-07-17,True
+P0491,Partner 0491,Kharadi,Viman Nagar,18.554823,73.940798,Motorcycle,Afternoon,691,10,2.520000,71,True,True,2025-04-03,True
+P0492,Partner 0492,Kharadi,Shivajinagar,18.544051,73.930036,Electric scooter,Morning,322,10,0.480000,47,True,True,2025-02-19,True
+P0493,Partner 0493,Kharadi,Kharadi,18.551396,73.944411,Motorcycle,Morning,604,20,2.510000,54,True,True,2026-01-22,True
+P0494,Partner 0494,Kharadi,Kharadi,18.549281,73.938941,Motorcycle,Morning,517,5,2.420000,41,False,True,2025-04-06,True
+P0495,Partner 0495,Kharadi,Kharadi,18.551956,73.932554,Bicycle,Evening,300,10,0.000000,23,True,True,2026-04-15,True
+P0496,Partner 0496,Viman Nagar,Kharadi,18.576481,73.912810,Bicycle,Afternoon,439,5,0.000000,18,False,True,2026-04-18,True
+P0497,Partner 0497,Kharadi,Kharadi,18.548910,73.935402,Motorcycle,Morning,554,8,2.420000,62,False,True,2025-10-31,True
+P0498,Partner 0498,Kharadi,Kharadi,18.546245,73.928068,Scooter,Morning,475,5,2.100000,14,False,True,2026-01-13,True
+P0499,Partner 0499,Kharadi,Kharadi,18.546738,73.931717,Scooter,Evening,426,5,2.620000,14,False,True,2025-10-06,True
+P0500,Partner 0500,Kharadi,Kharadi,18.547941,73.932907,Motorcycle,Evening,658,10,1.810000,62,False,True,2024-10-26,True

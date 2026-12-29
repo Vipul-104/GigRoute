@@ -1,0 +1,541 @@
+date,area,shift,is_simulated
+2026-12-10,Baner,Afternoon,True
+2026-12-10,Baner,Evening,True
+2026-12-10,Baner,Morning,True
+2026-12-10,Deccan,Afternoon,True
+2026-12-10,Deccan,Evening,True
+2026-12-10,Deccan,Morning,True
+2026-12-10,Hadapsar,Afternoon,True
+2026-12-10,Hadapsar,Evening,True
+2026-12-10,Hadapsar,Morning,True
+2026-12-10,Hinjewadi,Afternoon,True
+2026-12-10,Hinjewadi,Evening,True
+2026-12-10,Hinjewadi,Morning,True
+2026-12-10,Karve Nagar,Afternoon,True
+2026-12-10,Karve Nagar,Evening,True
+2026-12-10,Karve Nagar,Morning,True
+2026-12-10,Kharadi,Afternoon,True
+2026-12-10,Kharadi,Evening,True
+2026-12-10,Kharadi,Morning,True
+2026-12-10,Kothrud,Afternoon,True
+2026-12-10,Kothrud,Evening,True
+2026-12-10,Kothrud,Morning,True
+2026-12-10,Shivajinagar,Afternoon,True
+2026-12-10,Shivajinagar,Evening,True
+2026-12-10,Shivajinagar,Morning,True
+2026-12-10,Viman Nagar,Afternoon,True
+2026-12-10,Viman Nagar,Evening,True
+2026-12-10,Viman Nagar,Morning,True
+2026-12-10,Wakad,Afternoon,True
+2026-12-10,Wakad,Evening,True
+2026-12-10,Wakad,Morning,True
+2026-12-11,Baner,Afternoon,True
+2026-12-11,Baner,Evening,True
+2026-12-11,Baner,Morning,True
+2026-12-11,Deccan,Afternoon,True
+2026-12-11,Deccan,Evening,True
+2026-12-11,Deccan,Morning,True
+2026-12-11,Hadapsar,Afternoon,True
+2026-12-11,Hadapsar,Evening,True
+2026-12-11,Hadapsar,Morning,True
+2026-12-11,Hinjewadi,Afternoon,True
+2026-12-11,Hinjewadi,Evening,True
+2026-12-11,Hinjewadi,Morning,True
+2026-12-11,Karve Nagar,Afternoon,True
+2026-12-11,Karve Nagar,Evening,True
+2026-12-11,Karve Nagar,Morning,True
+2026-12-11,Kharadi,Afternoon,True
+2026-12-11,Kharadi,Evening,True
+2026-12-11,Kharadi,Morning,True
+2026-12-11,Kothrud,Afternoon,True
+2026-12-11,Kothrud,Evening,True
+2026-12-11,Kothrud,Morning,True
+2026-12-11,Shivajinagar,Afternoon,True
+2026-12-11,Shivajinagar,Evening,True
+2026-12-11,Shivajinagar,Morning,True
+2026-12-11,Viman Nagar,Afternoon,True
+2026-12-11,Viman Nagar,Evening,True
+2026-12-11,Viman Nagar,Morning,True
+2026-12-11,Wakad,Afternoon,True
+2026-12-11,Wakad,Evening,True
+2026-12-11,Wakad,Morning,True
+2026-12-12,Baner,Afternoon,True
+2026-12-12,Baner,Evening,True
+2026-12-12,Baner,Morning,True
+2026-12-12,Deccan,Afternoon,True
+2026-12-12,Deccan,Evening,True
+2026-12-12,Deccan,Morning,True
+2026-12-12,Hadapsar,Afternoon,True
+2026-12-12,Hadapsar,Evening,True
+2026-12-12,Hadapsar,Morning,True
+2026-12-12,Hinjewadi,Afternoon,True
+2026-12-12,Hinjewadi,Evening,True
+2026-12-12,Hinjewadi,Morning,True
+2026-12-12,Karve Nagar,Afternoon,True
+2026-12-12,Karve Nagar,Evening,True
+2026-12-12,Karve Nagar,Morning,True
+2026-12-12,Kharadi,Afternoon,True
+2026-12-12,Kharadi,Evening,True
+2026-12-12,Kharadi,Morning,True
+2026-12-12,Kothrud,Afternoon,True
+2026-12-12,Kothrud,Evening,True
+2026-12-12,Kothrud,Morning,True
+2026-12-12,Shivajinagar,Afternoon,True
+2026-12-12,Shivajinagar,Evening,True
+2026-12-12,Shivajinagar,Morning,True
+2026-12-12,Viman Nagar,Afternoon,True
+2026-12-12,Viman Nagar,Evening,True
+2026-12-12,Viman Nagar,Morning,True
+2026-12-12,Wakad,Afternoon,True
+2026-12-12,Wakad,Evening,True
+2026-12-12,Wakad,Morning,True
+2026-12-13,Baner,Afternoon,True
+2026-12-13,Baner,Evening,True
+2026-12-13,Baner,Morning,True
+2026-12-13,Deccan,Afternoon,True
+2026-12-13,Deccan,Evening,True
+2026-12-13,Deccan,Morning,True
+2026-12-13,Hadapsar,Afternoon,True
+2026-12-13,Hadapsar,Evening,True
+2026-12-13,Hadapsar,Morning,True
+2026-12-13,Hinjewadi,Afternoon,True
+2026-12-13,Hinjewadi,Evening,True
+2026-12-13,Hinjewadi,Morning,True
+2026-12-13,Karve Nagar,Afternoon,True
+2026-12-13,Karve Nagar,Evening,True
+2026-12-13,Karve Nagar,Morning,True
+2026-12-13,Kharadi,Afternoon,True
+2026-12-13,Kharadi,Evening,True
+2026-12-13,Kharadi,Morning,True
+2026-12-13,Kothrud,Afternoon,True
+2026-12-13,Kothrud,Evening,True
+2026-12-13,Kothrud,Morning,True
+2026-12-13,Shivajinagar,Afternoon,True
+2026-12-13,Shivajinagar,Evening,True
+2026-12-13,Shivajinagar,Morning,True
+2026-12-13,Viman Nagar,Afternoon,True
+2026-12-13,Viman Nagar,Evening,True
+2026-12-13,Viman Nagar,Morning,True
+2026-12-13,Wakad,Afternoon,True
+2026-12-13,Wakad,Evening,True
+2026-12-13,Wakad,Morning,True
+2026-12-14,Baner,Afternoon,True
+2026-12-14,Baner,Evening,True
+2026-12-14,Baner,Morning,True
+2026-12-14,Deccan,Afternoon,True
+2026-12-14,Deccan,Evening,True
+2026-12-14,Deccan,Morning,True
+2026-12-14,Hadapsar,Afternoon,True
+2026-12-14,Hadapsar,Evening,True
+2026-12-14,Hadapsar,Morning,True
+2026-12-14,Hinjewadi,Afternoon,True
+2026-12-14,Hinjewadi,Evening,True
+2026-12-14,Hinjewadi,Morning,True
+2026-12-14,Karve Nagar,Afternoon,True
+2026-12-14,Karve Nagar,Evening,True
+2026-12-14,Karve Nagar,Morning,True
+2026-12-14,Kharadi,Afternoon,True
+2026-12-14,Kharadi,Evening,True
+2026-12-14,Kharadi,Morning,True
+2026-12-14,Kothrud,Afternoon,True
+2026-12-14,Kothrud,Evening,True
+2026-12-14,Kothrud,Morning,True
+2026-12-14,Shivajinagar,Afternoon,True
+2026-12-14,Shivajinagar,Evening,True
+2026-12-14,Shivajinagar,Morning,True
+2026-12-14,Viman Nagar,Afternoon,True
+2026-12-14,Viman Nagar,Evening,True
+2026-12-14,Viman Nagar,Morning,True
+2026-12-14,Wakad,Afternoon,True
+2026-12-14,Wakad,Evening,True
+2026-12-14,Wakad,Morning,True
+2026-12-15,Baner,Afternoon,True
+2026-12-15,Baner,Evening,True
+2026-12-15,Baner,Morning,True
+2026-12-15,Deccan,Afternoon,True
+2026-12-15,Deccan,Evening,True
+2026-12-15,Deccan,Morning,True
+2026-12-15,Hadapsar,Afternoon,True
+2026-12-15,Hadapsar,Evening,True
+2026-12-15,Hadapsar,Morning,True
+2026-12-15,Hinjewadi,Afternoon,True
+2026-12-15,Hinjewadi,Evening,True
+2026-12-15,Hinjewadi,Morning,True
+2026-12-15,Karve Nagar,Afternoon,True
+2026-12-15,Karve Nagar,Evening,True
+2026-12-15,Karve Nagar,Morning,True
+2026-12-15,Kharadi,Afternoon,True
+2026-12-15,Kharadi,Evening,True
+2026-12-15,Kharadi,Morning,True
+2026-12-15,Kothrud,Afternoon,True
+2026-12-15,Kothrud,Evening,True
+2026-12-15,Kothrud,Morning,True
+2026-12-15,Shivajinagar,Afternoon,True
+2026-12-15,Shivajinagar,Evening,True
+2026-12-15,Shivajinagar,Morning,True
+2026-12-15,Viman Nagar,Afternoon,True
+2026-12-15,Viman Nagar,Evening,True
+2026-12-15,Viman Nagar,Morning,True
+2026-12-15,Wakad,Afternoon,True
+2026-12-15,Wakad,Evening,True
+2026-12-15,Wakad,Morning,True
+2026-12-16,Baner,Afternoon,True
+2026-12-16,Baner,Evening,True
+2026-12-16,Baner,Morning,True
+2026-12-16,Deccan,Afternoon,True
+2026-12-16,Deccan,Evening,True
+2026-12-16,Deccan,Morning,True
+2026-12-16,Hadapsar,Afternoon,True
+2026-12-16,Hadapsar,Evening,True
+2026-12-16,Hadapsar,Morning,True
+2026-12-16,Hinjewadi,Afternoon,True
+2026-12-16,Hinjewadi,Evening,True
+2026-12-16,Hinjewadi,Morning,True
+2026-12-16,Karve Nagar,Afternoon,True
+2026-12-16,Karve Nagar,Evening,True
+2026-12-16,Karve Nagar,Morning,True
+2026-12-16,Kharadi,Afternoon,True
+2026-12-16,Kharadi,Evening,True
+2026-12-16,Kharadi,Morning,True
+2026-12-16,Kothrud,Afternoon,True
+2026-12-16,Kothrud,Evening,True
+2026-12-16,Kothrud,Morning,True
+2026-12-16,Shivajinagar,Afternoon,True
+2026-12-16,Shivajinagar,Evening,True
+2026-12-16,Shivajinagar,Morning,True
+2026-12-16,Viman Nagar,Afternoon,True
+2026-12-16,Viman Nagar,Evening,True
+2026-12-16,Viman Nagar,Morning,True
+2026-12-16,Wakad,Afternoon,True
+2026-12-16,Wakad,Evening,True
+2026-12-16,Wakad,Morning,True
+2026-12-17,Baner,Afternoon,True
+2026-12-17,Baner,Evening,True
+2026-12-17,Baner,Morning,True
+2026-12-17,Deccan,Afternoon,True
+2026-12-17,Deccan,Evening,True
+2026-12-17,Deccan,Morning,True
+2026-12-17,Hadapsar,Afternoon,True
+2026-12-17,Hadapsar,Evening,True
+2026-12-17,Hadapsar,Morning,True
+2026-12-17,Hinjewadi,Afternoon,True
+2026-12-17,Hinjewadi,Evening,True
+2026-12-17,Hinjewadi,Morning,True
+2026-12-17,Karve Nagar,Afternoon,True
+2026-12-17,Karve Nagar,Evening,True
+2026-12-17,Karve Nagar,Morning,True
+2026-12-17,Kharadi,Afternoon,True
+2026-12-17,Kharadi,Evening,True
+2026-12-17,Kharadi,Morning,True
+2026-12-17,Kothrud,Afternoon,True
+2026-12-17,Kothrud,Evening,True
+2026-12-17,Kothrud,Morning,True
+2026-12-17,Shivajinagar,Afternoon,True
+2026-12-17,Shivajinagar,Evening,True
+2026-12-17,Shivajinagar,Morning,True
+2026-12-17,Viman Nagar,Afternoon,True
+2026-12-17,Viman Nagar,Evening,True
+2026-12-17,Viman Nagar,Morning,True
+2026-12-17,Wakad,Afternoon,True
+2026-12-17,Wakad,Evening,True
+2026-12-17,Wakad,Morning,True
+2026-12-18,Baner,Afternoon,True
+2026-12-18,Baner,Evening,True
+2026-12-18,Baner,Morning,True
+2026-12-18,Deccan,Afternoon,True
+2026-12-18,Deccan,Evening,True
+2026-12-18,Deccan,Morning,True
+2026-12-18,Hadapsar,Afternoon,True
+2026-12-18,Hadapsar,Evening,True
+2026-12-18,Hadapsar,Morning,True
+2026-12-18,Hinjewadi,Afternoon,True
+2026-12-18,Hinjewadi,Evening,True
+2026-12-18,Hinjewadi,Morning,True
+2026-12-18,Karve Nagar,Afternoon,True
+2026-12-18,Karve Nagar,Evening,True
+2026-12-18,Karve Nagar,Morning,True
+2026-12-18,Kharadi,Afternoon,True
+2026-12-18,Kharadi,Evening,True
+2026-12-18,Kharadi,Morning,True
+2026-12-18,Kothrud,Afternoon,True
+2026-12-18,Kothrud,Evening,True
+2026-12-18,Kothrud,Morning,True
+2026-12-18,Shivajinagar,Afternoon,True
+2026-12-18,Shivajinagar,Evening,True
+2026-12-18,Shivajinagar,Morning,True
+2026-12-18,Viman Nagar,Afternoon,True
+2026-12-18,Viman Nagar,Evening,True
+2026-12-18,Viman Nagar,Morning,True
+2026-12-18,Wakad,Afternoon,True
+2026-12-18,Wakad,Evening,True
+2026-12-18,Wakad,Morning,True
+2026-12-19,Baner,Afternoon,True
+2026-12-19,Baner,Evening,True
+2026-12-19,Baner,Morning,True
+2026-12-19,Deccan,Afternoon,True
+2026-12-19,Deccan,Evening,True
+2026-12-19,Deccan,Morning,True
+2026-12-19,Hadapsar,Afternoon,True
+2026-12-19,Hadapsar,Evening,True
+2026-12-19,Hadapsar,Morning,True
+2026-12-19,Hinjewadi,Afternoon,True
+2026-12-19,Hinjewadi,Evening,True
+2026-12-19,Hinjewadi,Morning,True
+2026-12-19,Karve Nagar,Afternoon,True
+2026-12-19,Karve Nagar,Evening,True
+2026-12-19,Karve Nagar,Morning,True
+2026-12-19,Kharadi,Afternoon,True
+2026-12-19,Kharadi,Evening,True
+2026-12-19,Kharadi,Morning,True
+2026-12-19,Kothrud,Afternoon,True
+2026-12-19,Kothrud,Evening,True
+2026-12-19,Kothrud,Morning,True
+2026-12-19,Shivajinagar,Afternoon,True
+2026-12-19,Shivajinagar,Evening,True
+2026-12-19,Shivajinagar,Morning,True
+2026-12-19,Viman Nagar,Afternoon,True
+2026-12-19,Viman Nagar,Evening,True
+2026-12-19,Viman Nagar,Morning,True
+2026-12-19,Wakad,Afternoon,True
+2026-12-19,Wakad,Evening,True
+2026-12-19,Wakad,Morning,True
+2026-12-20,Baner,Afternoon,True
+2026-12-20,Baner,Evening,True
+2026-12-20,Baner,Morning,True
+2026-12-20,Deccan,Afternoon,True
+2026-12-20,Deccan,Evening,True
+2026-12-20,Deccan,Morning,True
+2026-12-20,Hadapsar,Afternoon,True
+2026-12-20,Hadapsar,Evening,True
+2026-12-20,Hadapsar,Morning,True
+2026-12-20,Hinjewadi,Afternoon,True
+2026-12-20,Hinjewadi,Evening,True
+2026-12-20,Hinjewadi,Morning,True
+2026-12-20,Karve Nagar,Afternoon,True
+2026-12-20,Karve Nagar,Evening,True
+2026-12-20,Karve Nagar,Morning,True
+2026-12-20,Kharadi,Afternoon,True
+2026-12-20,Kharadi,Evening,True
+2026-12-20,Kharadi,Morning,True
+2026-12-20,Kothrud,Afternoon,True
+2026-12-20,Kothrud,Evening,True
+2026-12-20,Kothrud,Morning,True
+2026-12-20,Shivajinagar,Afternoon,True
+2026-12-20,Shivajinagar,Evening,True
+2026-12-20,Shivajinagar,Morning,True
+2026-12-20,Viman Nagar,Afternoon,True
+2026-12-20,Viman Nagar,Evening,True
+2026-12-20,Viman Nagar,Morning,True
+2026-12-20,Wakad,Afternoon,True
+2026-12-20,Wakad,Evening,True
+2026-12-20,Wakad,Morning,True
+2026-12-21,Baner,Afternoon,True
+2026-12-21,Baner,Evening,True
+2026-12-21,Baner,Morning,True
+2026-12-21,Deccan,Afternoon,True
+2026-12-21,Deccan,Evening,True
+2026-12-21,Deccan,Morning,True
+2026-12-21,Hadapsar,Afternoon,True
+2026-12-21,Hadapsar,Evening,True
+2026-12-21,Hadapsar,Morning,True
+2026-12-21,Hinjewadi,Afternoon,True
+2026-12-21,Hinjewadi,Evening,True
+2026-12-21,Hinjewadi,Morning,True
+2026-12-21,Karve Nagar,Afternoon,True
+2026-12-21,Karve Nagar,Evening,True
+2026-12-21,Karve Nagar,Morning,True
+2026-12-21,Kharadi,Afternoon,True
+2026-12-21,Kharadi,Evening,True
+2026-12-21,Kharadi,Morning,True
+2026-12-21,Kothrud,Afternoon,True
+2026-12-21,Kothrud,Evening,True
+2026-12-21,Kothrud,Morning,True
+2026-12-21,Shivajinagar,Afternoon,True
+2026-12-21,Shivajinagar,Evening,True
+2026-12-21,Shivajinagar,Morning,True
+2026-12-21,Viman Nagar,Afternoon,True
+2026-12-21,Viman Nagar,Evening,True
+2026-12-21,Viman Nagar,Morning,True
+2026-12-21,Wakad,Afternoon,True
+2026-12-21,Wakad,Evening,True
+2026-12-21,Wakad,Morning,True
+2026-12-22,Baner,Afternoon,True
+2026-12-22,Baner,Evening,True
+2026-12-22,Baner,Morning,True
+2026-12-22,Deccan,Afternoon,True
+2026-12-22,Deccan,Evening,True
+2026-12-22,Deccan,Morning,True
+2026-12-22,Hadapsar,Afternoon,True
+2026-12-22,Hadapsar,Evening,True
+2026-12-22,Hadapsar,Morning,True
+2026-12-22,Hinjewadi,Afternoon,True
+2026-12-22,Hinjewadi,Evening,True
+2026-12-22,Hinjewadi,Morning,True
+2026-12-22,Karve Nagar,Afternoon,True
+2026-12-22,Karve Nagar,Evening,True
+2026-12-22,Karve Nagar,Morning,True
+2026-12-22,Kharadi,Afternoon,True
+2026-12-22,Kharadi,Evening,True
+2026-12-22,Kharadi,Morning,True
+2026-12-22,Kothrud,Afternoon,True
+2026-12-22,Kothrud,Evening,True
+2026-12-22,Kothrud,Morning,True
+2026-12-22,Shivajinagar,Afternoon,True
+2026-12-22,Shivajinagar,Evening,True
+2026-12-22,Shivajinagar,Morning,True
+2026-12-22,Viman Nagar,Afternoon,True
+2026-12-22,Viman Nagar,Evening,True
+2026-12-22,Viman Nagar,Morning,True
+2026-12-22,Wakad,Afternoon,True
+2026-12-22,Wakad,Evening,True
+2026-12-22,Wakad,Morning,True
+2026-12-23,Baner,Afternoon,True
+2026-12-23,Baner,Evening,True
+2026-12-23,Baner,Morning,True
+2026-12-23,Deccan,Afternoon,True
+2026-12-23,Deccan,Evening,True
+2026-12-23,Deccan,Morning,True
+2026-12-23,Hadapsar,Afternoon,True
+2026-12-23,Hadapsar,Evening,True
+2026-12-23,Hadapsar,Morning,True
+2026-12-23,Hinjewadi,Afternoon,True
+2026-12-23,Hinjewadi,Evening,True
+2026-12-23,Hinjewadi,Morning,True
+2026-12-23,Karve Nagar,Afternoon,True
+2026-12-23,Karve Nagar,Evening,True
+2026-12-23,Karve Nagar,Morning,True
+2026-12-23,Kharadi,Afternoon,True
+2026-12-23,Kharadi,Evening,True
+2026-12-23,Kharadi,Morning,True
+2026-12-23,Kothrud,Afternoon,True
+2026-12-23,Kothrud,Evening,True
+2026-12-23,Kothrud,Morning,True
+2026-12-23,Shivajinagar,Afternoon,True
+2026-12-23,Shivajinagar,Evening,True
+2026-12-23,Shivajinagar,Morning,True
+2026-12-23,Viman Nagar,Afternoon,True
+2026-12-23,Viman Nagar,Evening,True
+2026-12-23,Viman Nagar,Morning,True
+2026-12-23,Wakad,Afternoon,True
+2026-12-23,Wakad,Evening,True
+2026-12-23,Wakad,Morning,True
+2026-12-24,Baner,Afternoon,True
+2026-12-24,Baner,Evening,True
+2026-12-24,Baner,Morning,True
+2026-12-24,Deccan,Afternoon,True
+2026-12-24,Deccan,Evening,True
+2026-12-24,Deccan,Morning,True
+2026-12-24,Hadapsar,Afternoon,True
+2026-12-24,Hadapsar,Evening,True
+2026-12-24,Hadapsar,Morning,True
+2026-12-24,Hinjewadi,Afternoon,True
+2026-12-24,Hinjewadi,Evening,True
+2026-12-24,Hinjewadi,Morning,True
+2026-12-24,Karve Nagar,Afternoon,True
+2026-12-24,Karve Nagar,Evening,True
+2026-12-24,Karve Nagar,Morning,True
+2026-12-24,Kharadi,Afternoon,True
+2026-12-24,Kharadi,Evening,True
+2026-12-24,Kharadi,Morning,True
+2026-12-24,Kothrud,Afternoon,True
+2026-12-24,Kothrud,Evening,True
+2026-12-24,Kothrud,Morning,True
+2026-12-24,Shivajinagar,Afternoon,True
+2026-12-24,Shivajinagar,Evening,True
+2026-12-24,Shivajinagar,Morning,True
+2026-12-24,Viman Nagar,Afternoon,True
+2026-12-24,Viman Nagar,Evening,True
+2026-12-24,Viman Nagar,Morning,True
+2026-12-24,Wakad,Afternoon,True
+2026-12-24,Wakad,Evening,True
+2026-12-24,Wakad,Morning,True
+2026-12-25,Baner,Afternoon,True
+2026-12-25,Baner,Evening,True
+2026-12-25,Baner,Morning,True
+2026-12-25,Deccan,Afternoon,True
+2026-12-25,Deccan,Evening,True
+2026-12-25,Deccan,Morning,True
+2026-12-25,Hadapsar,Afternoon,True
+2026-12-25,Hadapsar,Evening,True
+2026-12-25,Hadapsar,Morning,True
+2026-12-25,Hinjewadi,Afternoon,True
+2026-12-25,Hinjewadi,Evening,True
+2026-12-25,Hinjewadi,Morning,True
+2026-12-25,Karve Nagar,Afternoon,True
+2026-12-25,Karve Nagar,Evening,True
+2026-12-25,Karve Nagar,Morning,True
+2026-12-25,Kharadi,Afternoon,True
+2026-12-25,Kharadi,Evening,True
+2026-12-25,Kharadi,Morning,True
+2026-12-25,Kothrud,Afternoon,True
+2026-12-25,Kothrud,Evening,True
+2026-12-25,Kothrud,Morning,True
+2026-12-25,Shivajinagar,Afternoon,True
+2026-12-25,Shivajinagar,Evening,True
+2026-12-25,Shivajinagar,Morning,True
+2026-12-25,Viman Nagar,Afternoon,True
+2026-12-25,Viman Nagar,Evening,True
+2026-12-25,Viman Nagar,Morning,True
+2026-12-25,Wakad,Afternoon,True
+2026-12-25,Wakad,Evening,True
+2026-12-25,Wakad,Morning,True
+2026-12-26,Baner,Afternoon,True
+2026-12-26,Baner,Evening,True
+2026-12-26,Baner,Morning,True
+2026-12-26,Deccan,Afternoon,True
+2026-12-26,Deccan,Evening,True
+2026-12-26,Deccan,Morning,True
+2026-12-26,Hadapsar,Afternoon,True
+2026-12-26,Hadapsar,Evening,True
+2026-12-26,Hadapsar,Morning,True
+2026-12-26,Hinjewadi,Afternoon,True
+2026-12-26,Hinjewadi,Evening,True
+2026-12-26,Hinjewadi,Morning,True
+2026-12-26,Karve Nagar,Afternoon,True
+2026-12-26,Karve Nagar,Evening,True
+2026-12-26,Karve Nagar,Morning,True
+2026-12-26,Kharadi,Afternoon,True
+2026-12-26,Kharadi,Evening,True
+2026-12-26,Kharadi,Morning,True
+2026-12-26,Kothrud,Afternoon,True
+2026-12-26,Kothrud,Evening,True
+2026-12-26,Kothrud,Morning,True
+2026-12-26,Shivajinagar,Afternoon,True
+2026-12-26,Shivajinagar,Evening,True
+2026-12-26,Shivajinagar,Morning,True
+2026-12-26,Viman Nagar,Afternoon,True
+2026-12-26,Viman Nagar,Evening,True
+2026-12-26,Viman Nagar,Morning,True
+2026-12-26,Wakad,Afternoon,True
+2026-12-26,Wakad,Evening,True
+2026-12-26,Wakad,Morning,True
+2026-12-27,Baner,Afternoon,True
+2026-12-27,Baner,Evening,True
+2026-12-27,Baner,Morning,True
+2026-12-27,Deccan,Afternoon,True
+2026-12-27,Deccan,Evening,True
+2026-12-27,Deccan,Morning,True
+2026-12-27,Hadapsar,Afternoon,True
+2026-12-27,Hadapsar,Evening,True
+2026-12-27,Hadapsar,Morning,True
+2026-12-27,Hinjewadi,Afternoon,True
+2026-12-27,Hinjewadi,Evening,True
+2026-12-27,Hinjewadi,Morning,True
+2026-12-27,Karve Nagar,Afternoon,True
+2026-12-27,Karve Nagar,Evening,True
+2026-12-27,Karve Nagar,Morning,True
+2026-12-27,Kharadi,Afternoon,True
+2026-12-27,Kharadi,Evening,True
+2026-12-27,Kharadi,Morning,True
+2026-12-27,Kothrud,Afternoon,True
+2026-12-27,Kothrud,Evening,True
+2026-12-27,Kothrud,Morning,True
+2026-12-27,Shivajinagar,Afternoon,True
+2026-12-27,Shivajinagar,Evening,True
+2026-12-27,Shivajinagar,Morning,True
+2026-12-27,Viman Nagar,Afternoon,True
+2026-12-27,Viman Nagar,Evening,True
+2026-12-27,Viman Nagar,Morning,True
+2026-12-27,Wakad,Afternoon,True
+2026-12-27,Wakad,Evening,True
+2026-12-27,Wakad,Morning,True

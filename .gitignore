@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+/database/*.db*
+/database/*.sqlite*
+
+# Local inputs, credentials and release archives
+/data/raw/
+.env.*
+*.pem
+*.key
+/GigRoute*.zip
+
+/frontend/node_modules/
+/frontend/.next/
+/frontend/*.tsbuildinfo
+/frontend/next-env.d.ts
+/frontend/test-results/
+/frontend/out/
+
+*.tar.gz
+/portfolio/.openai/
+*.log

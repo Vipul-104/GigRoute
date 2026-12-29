@@ -1,0 +1,53 @@
+[data-testid="stMainBlockContainer"] {max-width:1240px;padding:1.3rem 3rem 3rem}
+[data-testid="stHeader"] {background:transparent;height:0}
+.gr-head,.gr-head>div,.gr-card,.gr-card>div {display:flex;align-items:center}
+.gr-head {justify-content:space-between;margin:0 0 6px}
+.gr-head>div {font-size:26px;font-weight:800;letter-spacing:-1.3px}
+.gr-head span {color:#ff7629}
+.gr-head img {margin-right:10px}
+.gr-head small {font-size:12px;font-weight:600;letter-spacing:.7px;color:#b5aabb;margin-right:38px}
+.gr-choose {font-size:24px;font-weight:750;letter-spacing:-.85px;margin-top:7px}
+[class*="st-key-entry_"],[data-testid="stForm"],[data-testid="stMetric"] {
+ background:#16131c;border:1px solid #342c3d;border-radius:18px;padding:1.3rem;
+ box-shadow:0 4px 12px #10243804;
+}
+[class*="st-key-entry_"] {transition:box-shadow .2s,border-color .2s}
+[class*="st-key-entry_"]:hover {box-shadow:0 8px 22px #1031480e;border-color:#9766cb}
+.st-key-entry_partner {border-color:#8e4828}
+.gr-card {gap:13px}
+.gr-card strong {font-size:21px;letter-spacing:-.6px}
+.gr-card>div {width:46px;height:46px;border-radius:14px;justify-content:center;background:#352447;color:#ba82fc}
+.st-key-entry_partner .gr-card>div {background:#422315;color:#ff7528}
+.st-key-entry_company .gr-card>div {background:#41281e;color:#fda358}
+.gr-copy {margin-top:14px;min-height:4.5em;color:#c0b7ca;font-size:15px;line-height:1.5}
+[data-testid="stButton"] button {font-weight:600;min-height:43px}
+[data-testid="stRadio"] [role="radiogroup"] {gap:7px}
+[data-testid="stRadio"] [role="radiogroup"] label {background:#16131c;padding:8px 13px;border-radius:10px;border:1px solid #483955;margin:0}
+[data-testid="stRadio"] [role="radiogroup"] label:has(input:checked) {background:#371b11;border-color:#ed6c26;color:#ffbd92}
+[data-testid="stRadio"] [role="radiogroup"] label:focus-within {outline:2px solid #b087ff}
+.st-key-partner_nav label:nth-child(2),.st-key-company_nav label:nth-child(2) {box-shadow:inset 0 -3px #b06fff}
+[data-testid="stMetric"] {padding:14px}
+@media(max-width:900px){
+ [data-testid="stMainBlockContainer"] {padding:1rem}
+ .gr-copy {min-height:6em}
+}
+@media(max-width:640px){
+ .gr-copy {min-height:0}
+ .gr-head small {font-size:10px;margin-right:23px}
+ .gr-head>div {font-size:22px}
+ .gr-choose {font-size:21px}
+}
+
+[data-testid="stAppViewContainer"],[data-testid="stApp"] {background:radial-gradient(ellipse at 87% 0,#271539 0,transparent 44%),#0b0a0e}
+.gr-head>div {font-style:italic}
+.gr-head small {font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:1.4px}
+.gr-head small:before {content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#ff7326;margin-right:9px;box-shadow:0 0 12px #ff7326}
+.gr-choose:before {content:"//";color:#ff7126;letter-spacing:-3px;margin-right:12px;font-style:italic}
+[class*="st-key-entry_"] {background:linear-gradient(125deg,#20192c,#131116 70%);position:relative}
+.st-key-entry_partner {background:linear-gradient(115deg,#2e1914,#161218 76%)}
+.gr-card:after {margin-left:auto;font:italic 900 38px Arial;color:#ffffff0d;letter-spacing:-2px;content:"01"}
+.st-key-entry_partner .gr-card:after {content:"02"}
+.st-key-entry_company .gr-card:after {content:"03"}
+.st-key-entry_partner button {background:linear-gradient(105deg,#ff6422,#ff9540);border:none;color:#190e08}
+[class*="st-key-entry_"] button:hover {border-color:#ff8b4a;color:#ff9e67;background:#241824}
+@media(max-width:1024px){.gr-card:after {display:none}}

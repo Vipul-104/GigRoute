@@ -1,0 +1,9 @@
+company_id,company_name,company_type,registration_status,created_date,is_simulated
+C001,SwiftBasket,Grocery,Approved,2026-01-06,True
+C002,UrbanMeals,Food,Approved,2026-01-11,True
+C003,RapidMart,Grocery,Approved,2026-01-16,True
+C004,ParcelLoop,Courier,Approved,2026-01-21,True
+C005,DailyDash,Grocery,Approved,2026-01-26,True
+C006,MetroCourier,Courier,Approved,2026-01-31,True
+C007,FreshRoute,Food,Approved,2026-02-05,True
+C008,LocalCart,Grocery,Approved,2026-02-10,True

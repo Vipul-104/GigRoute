@@ -1,0 +1,21 @@
+warehouse_id,company_id,warehouse_name,area,latitude,longitude,required_radius_km,created_date,is_simulated
+W001,C001,Kothrud Distribution Hub 1,Kothrud,18.501146,73.810249,5,2026-06-25,True
+W002,C002,Kothrud Distribution Hub 2,Kothrud,18.512481,73.811180,8,2026-07-07,True
+W003,C003,Karve Nagar Distribution Hub 1,Karve Nagar,18.491292,73.813518,8,2026-04-13,True
+W004,C004,Karve Nagar Distribution Hub 2,Karve Nagar,18.486969,73.823428,3,2026-07-02,True
+W005,C005,Deccan Distribution Hub 1,Deccan,18.517310,73.830551,8,2026-05-15,True
+W006,C006,Deccan Distribution Hub 2,Deccan,18.512634,73.835089,10,2026-04-07,True
+W007,C007,Baner Distribution Hub 1,Baner,18.554839,73.774358,3,2026-06-15,True
+W008,C008,Baner Distribution Hub 2,Baner,18.562978,73.779260,5,2026-06-29,True
+W009,C001,Wakad Distribution Hub 1,Wakad,18.601611,73.769186,5,2026-05-17,True
+W010,C002,Wakad Distribution Hub 2,Wakad,18.599757,73.763199,8,2026-06-08,True
+W011,C003,Hinjewadi Distribution Hub 1,Hinjewadi,18.600972,73.717116,5,2026-05-03,True
+W012,C004,Hinjewadi Distribution Hub 2,Hinjewadi,18.591199,73.719191,10,2026-04-19,True
+W013,C005,Viman Nagar Distribution Hub 1,Viman Nagar,18.565009,73.912440,5,2026-04-23,True
+W014,C006,Viman Nagar Distribution Hub 2,Viman Nagar,18.561056,73.914579,3,2026-06-23,True
+W015,C007,Hadapsar Distribution Hub 1,Hadapsar,18.497153,73.931553,10,2026-06-23,True
+W016,C008,Hadapsar Distribution Hub 2,Hadapsar,18.494181,73.930362,10,2026-04-29,True
+W017,C001,Shivajinagar Distribution Hub 1,Shivajinagar,18.534432,73.852241,10,2026-04-20,True
+W018,C002,Shivajinagar Distribution Hub 2,Shivajinagar,18.530718,73.846878,10,2026-06-06,True
+W019,C003,Kharadi Distribution Hub 1,Kharadi,18.552187,73.928635,8,2026-05-16,True
+W020,C004,Kharadi Distribution Hub 2,Kharadi,18.554241,73.939097,3,2026-04-12,True

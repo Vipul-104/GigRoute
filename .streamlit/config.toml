@@ -1,0 +1,13 @@
+[theme]
+base = "dark"
+primaryColor = "#ff7026"
+backgroundColor = "#0a090d"
+secondaryBackgroundColor = "#1c1924"
+textColor = "#faf8ff"
+baseRadius = "0.75rem"
+
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"

@@ -1,0 +1,52 @@
+﻿<svg viewBox="0 0 600 400" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <style>text {font:600 14px sans-serif;fill:#eefaff;paint-order:stroke;stroke:#102839;stroke-width:4px}
+.district {fill:#849eaf;font-size:11px;letter-spacing:2px}
+.count {font-size:20px;stroke:none}
+.trail {animation:drive 12s linear infinite}
+@keyframes drive {to{stroke-dashoffset:-300}}
+@media(prefers-reduced-motion:reduce){.trail {animation:none}}
+</style><defs>
+  <pattern id="gr-blocks" width="110" height="86" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+   <path d="M0 0H110V86H0Z M0 28H110M0 43H110M52 0V86M82 0V43M20 43V86M0 63H52M70 43V86M70 72H110" fill="none" stroke="#342846" stroke-width="2"/>
+   <path d="M6 7H45V21H6ZM89 50h15v15H89ZM26 69H45V81H26Z" fill="#251e31"/>
+  </pattern>
+  <linearGradient id="gr-fade"><stop stop-color="#0e0b11"/><stop offset="1" stop-color="#0e0b11" stop-opacity="0"/></linearGradient>
+  <radialGradient id="gr-bubble"><stop stop-color="#a058f6"/><stop offset="1" stop-color="#6620bd" stop-opacity=".55"/></radialGradient>
+  <path id="gr-road" d="M-100 350L127 252 169 254 252 215 304 215 342 166 381 151 420 97 490 97 730 -24"/>
+ </defs>
+ <path fill="url(#gr-blocks)" d="M-90 -120H720V530H-90Z"/>
+ <path fill="#403159" opacity=".7" d="M62 40L162 10 213 50 175 93 64 96ZM380 324L480 275 502 310 460 356 425 341ZM458 131L526 97 537 137 487 181Z"/>
+ <g stroke="#594669" stroke-width="5" fill="none">
+  <path d="M12 114L172 160 212 156 305 111 380 150 456 231 711 290M58 480L169 254 165 174 120 51 157 -50M242 501L229 318 252 215 220 125 275 -60M405 486L337 332 311 273 304 215 305 111 374 -10M0 404L226 318 396 313 480 259 570 203 690 170M577 434L502 310 456 231 414 193 420 97 355 6M500 -60L490 97 526 166 612 207M-20 200L80 187 195 226 275 289 350 270 414 193 571 128 701 10"/>
+  <use href="#gr-road" stroke-width="9"/>
+ </g>
+ <path d="M62 470Q155 328 238 358T365 296Q374 242 429 259T539 228Q608 142 700 189" stroke="#604792" stroke-width="18" fill="none"/>
+ <path d="M-60 -100H120V500H-60Z" fill="url(#gr-fade)"/>
+ <text class="district" x="175" y="100">ERANDWANE</text>
+ <text class="district" x="457" y="208">PUNE</text>
+ <text class="district" x="130" y="330">KARVE NAGAR</text>
+ <g class="trip">
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M99 264L127 252 169 254 252 215 304 215 342 166 381 151 420 97 466 97" stroke="#ff7014" stroke-width="18" opacity=".14"/>
+   <path d="M99 264L127 252 169 254 252 215 304 215 342 166 381 151 420 97 466 97" stroke="#ff6e1f" stroke-width="7"/>
+   <path class="trail" d="M99 264L127 252 169 254 252 215 304 215 342 166 381 151 420 97 466 97" stroke="#ffe1ac" stroke-width="3" stroke-dasharray="5 25"/>
+  </g>
+  <circle cx="99" cy="264" r="19" fill="#ff8b4f" opacity=".18"/>
+  <circle cx="99" cy="264" r="9" fill="#ff641e" stroke="white" stroke-width="4"/>
+  <g transform="translate(278 215)">
+   <circle r="38" fill="#4ff5bd" opacity=".16"/><circle r="24" fill="#ff842d" stroke="#5a271d" stroke-width="3"/>
+   <path d="M-11 8 12 -12 6 14 0 4Z" fill="#230d02"/>
+  </g>
+  <path d="M466 98Q428 58 466 51Q504 58 466 98" fill="#ffb25a"/>
+  <circle cx="466" cy="69" r="7" fill="#171221"/>
+  <text x="75" y="302">Kothrud</text><text x="488" y="75">Deccan</text>
+ </g>
+ <g class="supply" text-anchor="middle">
+  <g fill="url(#gr-bubble)" stroke="#c38cff" stroke-width="2">
+   <circle cx="112" cy="240" r="49"/><circle cx="310" cy="170" r="65"/><circle cx="483" cy="85" r="38"/>
+  </g>
+  <text x="112" y="247" class="count">27</text><text x="112" y="309">Kothrud</text>
+  <text x="310" y="177" class="count">42</text><text x="310" y="257">Erandwane</text>
+  <text x="483" y="92" class="count">18</text><text x="483" y="144">Deccan</text>
+ </g>
+ <style>.supply{display:none}</style></svg>
